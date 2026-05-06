@@ -248,15 +248,15 @@ def _slides(f: dict) -> list[dict]:
         {
             "kind": "stack",
             "eyebrow": "12 / Method and reproducibility",
-            "title": "Stack and sources",
+            "title": "Stack, sources, and where to dig deeper",
             "body": [
+                "Try it live: the interactive dashboard at wildcraft958.github.io/wb-election-2026 lets you filter the choropleth by metric and district, drag a slider to set the SIR critical-seat threshold, isolate K-means archetypes, and search any constituency by name or AC number.",
+                "Code, scrapers, cleaned datasets, and a one-command pipeline (./run_all.sh) live at github.com/wildcraft958/wb-election-2026.",
                 "Data: Wikipedia AC tables (2006, 2011, 2016, 2021, 2026), CEO West Bengal SIR draft electorate PDF, Datameet shapefile, 2011 District Census Handbook district-level demographics, hand-curated defections list cross-checked against AC numbers.",
                 "Stack: Python, pandas, scikit-learn, SHAP, statsmodels, linearmodels, PySAL/esda, GeoPandas, Folium, pdfplumber, networkx, fpdf2.",
-                "Pipeline runs end-to-end with one command: ./run_all.sh.",
-                "Code: github.com/wildcraft958/wb-election-2026   |   Live dashboard: wildcraft958.github.io/wb-election-2026",
-                "Headline state numbers (45.4% / 40.8% / 92.93%) are reported as published by ECI. Per-AC values come from my own pipeline; the two differ by 1 to 2 points because Wikipedia tables only show the top two candidates per seat, which slightly under-attributes 3rd place votes.",
+                "Headline state numbers (45.4% / 40.8% / 92.93%) are reported as published by ECI. Per-AC values come from my pipeline; the two differ by 1 to 2 points because Wikipedia tables only show the top two candidates per seat, which slightly under-attributes 3rd-place votes.",
             ],
-            "takeaway": "Methodology, not commentary. Re-run any number you don't trust by re-running the script that produced it.",
+            "takeaway": "Methodology, not commentary. Run the dashboard at wildcraft958.github.io/wb-election-2026 to explore. Re-run any number you don't trust by running the script that produced it in github.com/wildcraft958/wb-election-2026.",
         },
     ]
 
