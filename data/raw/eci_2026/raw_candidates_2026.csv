@@ -1,0 +1,851 @@
+ac_no,ac_name,district,candidate_name,party,votes,total_electors,total_votes_polled,rank,party_canonical
+1,Mekliganj (SC),Cooch Behar,Dadhiram Roy,Bharatiya Janata Party,119109,0,218870,1,BJP
+1,Mekliganj (SC),Cooch Behar,Paresh Adhikary,All India Trinamool Congress,89525,0,218870,2,AITC
+1,Mekliganj (SC),Cooch Behar,Others (3rd place onwards),Others,10236,0,218870,3,OTHER
+2,Mathabhanga (SC),Cooch Behar,Nisith Pramanik,Bharatiya Janata Party,143340,0,241842,1,BJP
+2,Mathabhanga (SC),Cooch Behar,Sablu Barman,All India Trinamool Congress,86250,0,241842,2,AITC
+2,Mathabhanga (SC),Cooch Behar,Others (3rd place onwards),Others,12252,0,241842,3,OTHER
+3,Cooch Behar Uttar (SC),Cooch Behar,Sukumar Roy,Bharatiya Janata Party,155327,0,254176,1,BJP
+3,Cooch Behar Uttar (SC),Cooch Behar,Partha Pratim Roy,All India Trinamool Congress,84943,0,254176,2,AITC
+3,Cooch Behar Uttar (SC),Cooch Behar,Others (3rd place onwards),Others,13906,0,254176,3,OTHER
+4,Cooch Behar Dakshin,Cooch Behar,Rathindra Bose,Bharatiya Janata Party,108482,0,205653,1,BJP
+4,Cooch Behar Dakshin,Cooch Behar,Avijit De Bhowmik,All India Trinamool Congress,84237,0,205653,2,AITC
+4,Cooch Behar Dakshin,Cooch Behar,Others (3rd place onwards),Others,12934,0,205653,3,OTHER
+5,Sitalkuchi (SC),Cooch Behar,Sabitri Barman,Bharatiya Janata Party,144367,0,279835,1,BJP
+5,Sitalkuchi (SC),Cooch Behar,Harihar Das,All India Trinamool Congress,119089,0,279835,2,AITC
+5,Sitalkuchi (SC),Cooch Behar,Others (3rd place onwards),Others,16379,0,279835,3,OTHER
+6,Sitai (SC),Cooch Behar,Sangita Roy,All India Trinamool Congress,128188,0,265345,1,AITC
+6,Sitai (SC),Cooch Behar,Ashutosh Barma,Bharatiya Janata Party,125467,0,265345,2,BJP
+6,Sitai (SC),Cooch Behar,Others (3rd place onwards),Others,11690,0,265345,3,OTHER
+7,Dinhata,Cooch Behar,Ajay Ray,Bharatiya Janata Party,138255,0,267936,1,BJP
+7,Dinhata,Cooch Behar,Udayan Guha,All India Trinamool Congress,120808,0,267936,2,AITC
+7,Dinhata,Cooch Behar,Others (3rd place onwards),Others,8873,0,267936,3,OTHER
+8,Natabari,Cooch Behar,Girija Shankar Ray,Bharatiya Janata Party,126911,0,232736,1,BJP
+8,Natabari,Cooch Behar,Sailendra Nath Barma,All India Trinamool Congress,92298,0,232736,2,AITC
+8,Natabari,Cooch Behar,Others (3rd place onwards),Others,13527,0,232736,3,OTHER
+9,Tufanganj,Cooch Behar,Malati Rava Roy,Bharatiya Janata Party,122525,0,230831,1,BJP
+9,Tufanganj,Cooch Behar,Shibshankar Paul,All India Trinamool Congress,96068,0,230831,2,AITC
+9,Tufanganj,Cooch Behar,Others (3rd place onwards),Others,12238,0,230831,3,OTHER
+10,Kumargram (ST),Alipurduar,Manoj Kumar Oraon,Bharatiya Janata Party,143044,0,246840,1,BJP
+10,Kumargram (ST),Alipurduar,Rajeev Tirkey,All India Trinamool Congress,90167,0,246840,2,AITC
+10,Kumargram (ST),Alipurduar,Others (3rd place onwards),Others,13629,0,246840,3,OTHER
+11,Kalchini (ST),Alipurduar,Bishal Lama,Bharatiya Janata Party,114759,0,202611,1,BJP
+11,Kalchini (ST),Alipurduar,Birendra Bara,All India Trinamool Congress,76916,0,202611,2,AITC
+11,Kalchini (ST),Alipurduar,Others (3rd place onwards),Others,10936,0,202611,3,OTHER
+12,Alipurduars,Alipurduar,Paritosh Das,Bharatiya Janata Party,143242,0,232460,1,BJP
+12,Alipurduars,Alipurduar,Suman Kanjilal,All India Trinamool Congress,72822,0,232460,2,AITC
+12,Alipurduars,Alipurduar,Others (3rd place onwards),Others,16396,0,232460,3,OTHER
+13,Falakata,Alipurduar,Dipak Barman,Bharatiya Janata Party,134370,0,235944,1,BJP
+13,Falakata,Alipurduar,Subhash Chandra Roy,All India Trinamool Congress,88371,0,235944,2,AITC
+13,Falakata,Alipurduar,Others (3rd place onwards),Others,13203,0,235944,3,OTHER
+14,Madarihat,Alipurduar,Laxuman Limbu,Bharatiya Janata Party,102488,0,176764,1,BJP
+14,Madarihat,Alipurduar,Jay Prakash Toppo,All India Trinamool Congress,61578,0,176764,2,AITC
+14,Madarihat,Alipurduar,Others (3rd place onwards),Others,12698,0,176764,3,OTHER
+15,Dhupguri (SC),Jalpaiguri,Naresh Roy,Bharatiya Janata Party,134798,0,248476,1,BJP
+15,Dhupguri (SC),Jalpaiguri,Nirmal Chandra Roy,All India Trinamool Congress,96248,0,248476,2,AITC
+15,Dhupguri (SC),Jalpaiguri,Others (3rd place onwards),Others,17430,0,248476,3,OTHER
+16,Maynaguri (SC),Jalpaiguri,Dalim Chandra Roy,Bharatiya Janata Party,147403,0,251455,1,BJP
+16,Maynaguri (SC),Jalpaiguri,Rammohan Ray,All India Trinamool Congress,90900,0,251455,2,AITC
+16,Maynaguri (SC),Jalpaiguri,Others (3rd place onwards),Others,13152,0,251455,3,OTHER
+17,Jalpaiguri (SC),Jalpaiguri,Ananta Deb Adhikary,Bharatiya Janata Party,142987,0,237876,1,BJP
+17,Jalpaiguri (SC),Jalpaiguri,Krishna Das,All India Trinamool Congress,74182,0,237876,2,AITC
+17,Jalpaiguri (SC),Jalpaiguri,Others (3rd place onwards),Others,20707,0,237876,3,OTHER
+18,Rajganj (SC),Jalpaiguri,Dinesh Sarkar,Bharatiya Janata Party,114657,0,224378,1,BJP
+18,Rajganj (SC),Jalpaiguri,Swapna Barman,All India Trinamool Congress,93180,0,224378,2,AITC
+18,Rajganj (SC),Jalpaiguri,Others (3rd place onwards),Others,16541,0,224378,3,OTHER
+19,Dabgram-Phulbari,Jalpaiguri,Sikha Chatterjee,Bharatiya Janata Party,166300,0,251893,1,BJP
+19,Dabgram-Phulbari,Jalpaiguri,Ranjan Shil Sharma,All India Trinamool Congress,68585,0,251893,2,AITC
+19,Dabgram-Phulbari,Jalpaiguri,Others (3rd place onwards),Others,17008,0,251893,3,OTHER
+20,Mal (ST),Jalpaiguri,Sukra Munda,Bharatiya Janata Party,112095,0,224459,1,BJP
+20,Mal (ST),Jalpaiguri,Bulu Chik Baraik,All India Trinamool Congress,96603,0,224459,2,AITC
+20,Mal (ST),Jalpaiguri,Others (3rd place onwards),Others,15761,0,224459,3,OTHER
+21,Nagrakata (ST),Jalpaiguri,Puna Bhengra,Bharatiya Janata Party,103478,0,203978,1,BJP
+21,Nagrakata (ST),Jalpaiguri,Sanjay Kujur,All India Trinamool Congress,77620,0,203978,2,AITC
+21,Nagrakata (ST),Jalpaiguri,Others (3rd place onwards),Others,22880,0,203978,3,OTHER
+22,Kalimpong,Kalimpong,Bharat Kumar Chetri,Bharatiya Janata Party,84290,0,169461,1,BJP
+22,Kalimpong,Kalimpong,Ruden Sada Lepcha,BGPM,62826,0,169461,2,OTHER
+22,Kalimpong,Kalimpong,Others (3rd place onwards),Others,22345,0,169461,3,OTHER
+23,Darjeeling,Darjeeling,Noman Rai,Bharatiya Janata Party,62076,0,173785,1,BJP
+23,Darjeeling,Darjeeling,Bijoy Kumar Rai,BGPM,56019,0,173785,2,OTHER
+23,Darjeeling,Darjeeling,Others (3rd place onwards),Others,55690,0,173785,3,OTHER
+24,Kurseong,Darjeeling,Sonam Lama,Bharatiya Janata Party,74878,0,181831,1,BJP
+24,Kurseong,Darjeeling,Amar Lama,BGPM,57871,0,181831,2,OTHER
+24,Kurseong,Darjeeling,Others (3rd place onwards),Others,49082,0,181831,3,OTHER
+25,Matigara-Naxalbari (SC),Darjeeling,Anandamoy Barman,Bharatiya Janata Party,166905,0,250985,1,BJP
+25,Matigara-Naxalbari (SC),Darjeeling,Sankar Malakar,All India Trinamool Congress,62640,0,250985,2,AITC
+25,Matigara-Naxalbari (SC),Darjeeling,Others (3rd place onwards),Others,21440,0,250985,3,OTHER
+26,Siliguri,Darjeeling,Shankar Ghosh,Bharatiya Janata Party,120760,0,183582,1,BJP
+26,Siliguri,Darjeeling,Goutam Deb,All India Trinamool Congress,47568,0,183582,2,AITC
+26,Siliguri,Darjeeling,Others (3rd place onwards),Others,15254,0,183582,3,OTHER
+27,Phansidewa (ST),Darjeeling,Durga Murmu,Bharatiya Janata Party,118241,0,207732,1,BJP
+27,Phansidewa (ST),Darjeeling,Reena Toppo Ekka,All India Trinamool Congress,72978,0,207732,2,AITC
+27,Phansidewa (ST),Darjeeling,Others (3rd place onwards),Others,16513,0,207732,3,OTHER
+28,Chopra,Uttar Dinajpur,Hamidul Rahaman,All India Trinamool Congress,120986,0,211145,1,AITC
+28,Chopra,Uttar Dinajpur,Shankar Adhikari,Bharatiya Janata Party,51862,0,211145,2,BJP
+28,Chopra,Uttar Dinajpur,Others (3rd place onwards),Others,38297,0,211145,3,OTHER
+29,Islampur,Uttar Dinajpur,Kanaia Lal Agarwal,All India Trinamool Congress,108117,0,185960,1,AITC
+29,Islampur,Uttar Dinajpur,Chitrajit Roy,Bharatiya Janata Party,68054,0,185960,2,BJP
+29,Islampur,Uttar Dinajpur,Others (3rd place onwards),Others,9789,0,185960,3,OTHER
+30,Goalpokhar,Uttar Dinajpur,Md. Ghulam Rabbani,All India Trinamool Congress,122105,0,183176,1,AITC
+30,Goalpokhar,Uttar Dinajpur,Sarajit Biswas,Bharatiya Janata Party,38315,0,183176,2,BJP
+30,Goalpokhar,Uttar Dinajpur,Others (3rd place onwards),Others,22756,0,183176,3,OTHER
+31,Chakulia,Uttar Dinajpur,Minhajul Arfin Azad,All India Trinamool Congress,90277,0,199111,1,AITC
+31,Chakulia,Uttar Dinajpur,Manoj Kumar Jain,Bharatiya Janata Party,62266,0,199111,2,BJP
+31,Chakulia,Uttar Dinajpur,Others (3rd place onwards),Others,46568,0,199111,3,OTHER
+32,Karandighi,Uttar Dinajpur,Biraj Biswas,Bharatiya Janata Party,96260,0,219973,1,BJP
+32,Karandighi,Uttar Dinajpur,Goutam Paul,All India Trinamool Congress,76391,0,219973,2,AITC
+32,Karandighi,Uttar Dinajpur,Others (3rd place onwards),Others,47322,0,219973,3,OTHER
+33,Hemtabad (SC),Uttar Dinajpur,Haripada Barman,Bharatiya Janata Party,115529,0,239389,1,BJP
+33,Hemtabad (SC),Uttar Dinajpur,Satyajit Barman,All India Trinamool Congress,103168,0,239389,2,AITC
+33,Hemtabad (SC),Uttar Dinajpur,Others (3rd place onwards),Others,20692,0,239389,3,OTHER
+34,Kaliaganj (SC),Uttar Dinajpur,Utpal Brahmacharo,Bharatiya Janata Party,158349,0,258234,1,BJP
+34,Kaliaganj (SC),Uttar Dinajpur,Nitai Baishya,All India Trinamool Congress,81924,0,258234,2,AITC
+34,Kaliaganj (SC),Uttar Dinajpur,Others (3rd place onwards),Others,17961,0,258234,3,OTHER
+35,Raiganj,Uttar Dinajpur,Koushik Chowdhury,Bharatiya Janata Party,105561,0,165742,1,BJP
+35,Raiganj,Uttar Dinajpur,Krishna Kalyani,All India Trinamool Congress,46828,0,165742,2,AITC
+35,Raiganj,Uttar Dinajpur,Others (3rd place onwards),Others,13353,0,165742,3,OTHER
+36,Itahar,Uttar Dinajpur,Mosaraf Hussen,All India Trinamool Congress,98172,0,204142,1,AITC
+36,Itahar,Uttar Dinajpur,Sabita Barman,Bharatiya Janata Party,70294,0,204142,2,BJP
+36,Itahar,Uttar Dinajpur,Others (3rd place onwards),Others,35676,0,204142,3,OTHER
+37,Kushmandi (SC),Dakshin Dinajpur,Tapas Chandra Roy,Bharatiya Janata Party,97437,0,199543,1,BJP
+37,Kushmandi (SC),Dakshin Dinajpur,Rekha Roy,All India Trinamool Congress,88374,0,199543,2,AITC
+37,Kushmandi (SC),Dakshin Dinajpur,Others (3rd place onwards),Others,13732,0,199543,3,OTHER
+38,Kumarganj,Dakshin Dinajpur,Toraf Hossain Mandal,All India Trinamool Congress,82791,0,173858,1,AITC
+38,Kumarganj,Dakshin Dinajpur,Subhendu Sarkar,Bharatiya Janata Party,76106,0,173858,2,BJP
+38,Kumarganj,Dakshin Dinajpur,Others (3rd place onwards),Others,14961,0,173858,3,OTHER
+39,Balurghat,Dakshin Dinajpur,Bidyut Kumar Roy,Bharatiya Janata Party,95697,0,158308,1,BJP
+39,Balurghat,Dakshin Dinajpur,Arpita Ghosh,All India Trinamool Congress,48121,0,158308,2,AITC
+39,Balurghat,Dakshin Dinajpur,Others (3rd place onwards),Others,14490,0,158308,3,OTHER
+40,Tapan (ST),Dakshin Dinajpur,Budhrai Tudu,Bharatiya Janata Party,105780,0,186693,1,BJP
+40,Tapan (ST),Dakshin Dinajpur,Chintamoni Biha,All India Trinamool Congress,68793,0,186693,2,AITC
+40,Tapan (ST),Dakshin Dinajpur,Others (3rd place onwards),Others,12120,0,186693,3,OTHER
+41,Gangarampur (SC),Dakshin Dinajpur,Satyendra Nath Roy,Bharatiya Janata Party,105083,0,192813,1,BJP
+41,Gangarampur (SC),Dakshin Dinajpur,Goutam Das,All India Trinamool Congress,76744,0,192813,2,AITC
+41,Gangarampur (SC),Dakshin Dinajpur,Others (3rd place onwards),Others,10986,0,192813,3,OTHER
+42,Harirampur,Dakshin Dinajpur,Biplab Mitra,All India Trinamool Congress,93098,0,204073,1,AITC
+42,Harirampur,Dakshin Dinajpur,Debabrata Majumder,Bharatiya Janata Party,91112,0,204073,2,BJP
+42,Harirampur,Dakshin Dinajpur,Others (3rd place onwards),Others,19863,0,204073,3,OTHER
+43,Habibpur (ST),Malda,Joyel Murmu,Bharatiya Janata Party,142062,0,227627,1,BJP
+43,Habibpur (ST),Malda,Amal Kisku,All India Trinamool Congress,63874,0,227627,2,AITC
+43,Habibpur (ST),Malda,Others (3rd place onwards),Others,21691,0,227627,3,OTHER
+44,Gazole (SC),Malda,Chinmoy Deb Barman,Bharatiya Janata Party,131541,0,243865,1,BJP
+44,Gazole (SC),Malda,Prasenjit Das,All India Trinamool Congress,93349,0,243865,2,AITC
+44,Gazole (SC),Malda,Others (3rd place onwards),Others,18975,0,243865,3,OTHER
+45,Chanchal,Malda,Prasun Banerjee,All India Trinamool Congress,128014,0,234415,1,AITC
+45,Chanchal,Malda,Ratan Das,Bharatiya Janata Party,64140,0,234415,2,BJP
+45,Chanchal,Malda,Others (3rd place onwards),Others,42261,0,234415,3,OTHER
+46,Harishchandrapur,Malda,Md. Matibur Rahaman,All India Trinamool Congress,113104,0,227116,1,AITC
+46,Harishchandrapur,Malda,Ratan Das,Bharatiya Janata Party,64833,0,227116,2,BJP
+46,Harishchandrapur,Malda,Others (3rd place onwards),Others,49179,0,227116,3,OTHER
+47,Malatipur,Malda,Abdur Rahim Boxi,All India Trinamool Congress,104123,0,202024,1,AITC
+47,Malatipur,Malda,Mausam Noor,Indian National Congress,44376,0,202024,2,INC
+47,Malatipur,Malda,Others (3rd place onwards),Others,53525,0,202024,3,OTHER
+48,Ratua,Malda,Samar Mukherjee,All India Trinamool Congress,106834,0,233160,1,AITC
+48,Ratua,Malda,Abhishek Singhania,Bharatiya Janata Party,74272,0,233160,2,BJP
+48,Ratua,Malda,Others (3rd place onwards),Others,52054,0,233160,3,OTHER
+49,Manikchak,Malda,Gour Chandra Mandal,Bharatiya Janata Party,110118,0,225375,1,BJP
+49,Manikchak,Malda,Kabita Mandal,All India Trinamool Congress,96180,0,225375,2,AITC
+49,Manikchak,Malda,Others (3rd place onwards),Others,19077,0,225375,3,OTHER
+50,Maldaha,Malda,Gopal Chandra Saha,Bharatiya Janata Party,123656,0,220814,1,BJP
+50,Maldaha,Malda,Lipika Barman Ghosh,All India Trinamool Congress,73528,0,220814,2,AITC
+50,Maldaha,Malda,Others (3rd place onwards),Others,23630,0,220814,3,OTHER
+51,English Bazar,Malda,Amlan Bhaduri,Bharatiya Janata Party,154096,0,234545,1,BJP
+51,English Bazar,Malda,Asis Kundu,All India Trinamool Congress,60312,0,234545,2,AITC
+51,English Bazar,Malda,Others (3rd place onwards),Others,20137,0,234545,3,OTHER
+52,Mothabari,Malda,Md. Najrul Islam,All India Trinamool Congress,65705,0,162195,1,AITC
+52,Mothabari,Malda,Nibaran Ghosh,Bharatiya Janata Party,55209,0,162195,2,BJP
+52,Mothabari,Malda,Others (3rd place onwards),Others,41281,0,162195,3,OTHER
+53,Sujapur,Malda,Sabina Yeasmin,All India Trinamool Congress,112795,0,227135,1,AITC
+53,Sujapur,Malda,Md. Abdul Hannan,Indian National Congress,52508,0,227135,2,INC
+53,Sujapur,Malda,Others (3rd place onwards),Others,61832,0,227135,3,OTHER
+54,Baisnabnagar,Malda,Raju Karmakar,Bharatiya Janata Party,108692,0,224849,1,BJP
+54,Baisnabnagar,Malda,Chandana Sarkar,All India Trinamool Congress,61811,0,224849,2,AITC
+54,Baisnabnagar,Malda,Others (3rd place onwards),Others,54346,0,224849,3,OTHER
+55,Farakka,Murshidabad,Motab Shaikh,Indian National Congress,63050,0,174847,1,INC
+55,Farakka,Murshidabad,Sunil Chowdhuri,Bharatiya Janata Party,54857,0,174847,2,BJP
+55,Farakka,Murshidabad,Others (3rd place onwards),Others,56940,0,174847,3,OTHER
+56,Samserganj,Murshidabad,Mohammad Noor Alam,All India Trinamool Congress,61918,0,155417,1,AITC
+56,Samserganj,Murshidabad,Nazme Alam,Indian National Congress,54331,0,155417,2,INC
+56,Samserganj,Murshidabad,Others (3rd place onwards),Others,39168,0,155417,3,OTHER
+57,Suti,Murshidabad,Emani Biswas,All India Trinamool Congress,81330,0,220825,1,AITC
+57,Suti,Murshidabad,Mahabir Ghosh,Bharatiya Janata Party,68973,0,220825,2,BJP
+57,Suti,Murshidabad,Others (3rd place onwards),Others,70522,0,220825,3,OTHER
+58,Jangipur,Murshidabad,Chitta Mukherjee,Bharatiya Janata Party,91201,0,212590,1,BJP
+58,Jangipur,Murshidabad,Jakir Hossain,All India Trinamool Congress,80659,0,212590,2,AITC
+58,Jangipur,Murshidabad,Others (3rd place onwards),Others,40730,0,212590,3,OTHER
+59,Raghunathganj,Murshidabad,Akhruzzaman,All India Trinamool Congress,88909,0,194762,1,AITC
+59,Raghunathganj,Murshidabad,Nasir Saikh,Indian National Congress,43854,0,194762,2,INC
+59,Raghunathganj,Murshidabad,Others (3rd place onwards),Others,61999,0,194762,3,OTHER
+60,Sagardighi,Murshidabad,Bayron Biswas,All India Trinamool Congress,90781,0,207642,1,AITC
+60,Sagardighi,Murshidabad,Tapas Kumar Chakraborty,Bharatiya Janata Party,56521,0,207642,2,BJP
+60,Sagardighi,Murshidabad,Others (3rd place onwards),Others,60340,0,207642,3,OTHER
+61,Lalgola,Murshidabad,Abdul Aziz,All India Trinamool Congress,67954,0,180154,1,AITC
+61,Lalgola,Murshidabad,Md. Touhidur Rahaman,Indian National Congress,48994,0,180154,2,INC
+61,Lalgola,Murshidabad,Others (3rd place onwards),Others,63206,0,180154,3,OTHER
+62,Bhagabangola,Murshidabad,Reyat Hossain Sarkar,All India Trinamool Congress,105997,0,218236,1,AITC
+62,Bhagabangola,Murshidabad,Mahmudal Hassan,Communist Party of India (Marxist),49590,0,218236,2,CPM
+62,Bhagabangola,Murshidabad,Others (3rd place onwards),Others,62649,0,218236,3,OTHER
+63,Raninagar,Murshidabad,Julfikar Ali,Indian National Congress,79423,0,237225,1,INC
+63,Raninagar,Murshidabad,Abdul Soumik Hossain,All India Trinamool Congress,76722,0,237225,2,AITC
+63,Raninagar,Murshidabad,Others (3rd place onwards),Others,81080,0,237225,3,OTHER
+64,Murshidabad,Murshidabad,Gouri Shankar Ghosh,Bharatiya Janata Party,114443,0,237532,1,BJP
+64,Murshidabad,Murshidabad,Shaoni Singha Roy,All India Trinamool Congress,82922,0,237532,2,AITC
+64,Murshidabad,Murshidabad,Others (3rd place onwards),Others,40167,0,237532,3,OTHER
+65,Nabagram (SC),Murshidabad,Dilip Saha,Bharatiya Janata Party,78739,0,221550,1,BJP
+65,Nabagram (SC),Murshidabad,Pronab Chandra Das,All India Trinamool Congress,72820,0,221550,2,AITC
+65,Nabagram (SC),Murshidabad,Others (3rd place onwards),Others,69991,0,221550,3,OTHER
+66,Khargram (SC),Murshidabad,Mitali Mal,Bharatiya Janata Party,77748,0,204492,1,BJP
+66,Khargram (SC),Murshidabad,Ashis Marjit,All India Trinamool Congress,68415,0,204492,2,AITC
+66,Khargram (SC),Murshidabad,Others (3rd place onwards),Others,58329,0,204492,3,OTHER
+67,Burwan (SC),Murshidabad,Sukhen Kumar Bagdi,Bharatiya Janata Party,91661,0,188914,1,BJP
+67,Burwan (SC),Murshidabad,Protima Rajak,All India Trinamool Congress,69361,0,188914,2,AITC
+67,Burwan (SC),Murshidabad,Others (3rd place onwards),Others,27892,0,188914,3,OTHER
+68,Kandi,Murshidabad,Gargi Das Ghosh,Bharatiya Janata Party,73355,0,199443,1,BJP
+68,Kandi,Murshidabad,Apurba Sarkar,All India Trinamool Congress,63020,0,199443,2,AITC
+68,Kandi,Murshidabad,Others (3rd place onwards),Others,63068,0,199443,3,OTHER
+69,Bharatpur,Murshidabad,Mustafizur Rahaman,All India Trinamool Congress,90870,0,214417,1,AITC
+69,Bharatpur,Murshidabad,Anamika Ghosh,Bharatiya Janata Party,60117,0,214417,2,BJP
+69,Bharatpur,Murshidabad,Others (3rd place onwards),Others,63430,0,214417,3,OTHER
+70,Rejinagar,Murshidabad,Humayun Kabir,Aam Janata Unnayan Party,123536,0,239318,1,AJUP
+70,Rejinagar,Murshidabad,Bapan Ghosh,Bharatiya Janata Party,64660,0,239318,2,BJP
+70,Rejinagar,Murshidabad,Others (3rd place onwards),Others,51122,0,239318,3,OTHER
+71,Beldanga,Murshidabad,Bharat Kumar Jhawar,Bharatiya Janata Party,72872,0,228582,1,BJP
+71,Beldanga,Murshidabad,Rabiul Alam Chowdhury,All India Trinamool Congress,59664,0,228582,2,AITC
+71,Beldanga,Murshidabad,Others (3rd place onwards),Others,96046,0,228582,3,OTHER
+72,Baharampur,Murshidabad,Subrata Maitra,Bharatiya Janata Party,91088,0,224244,1,BJP
+72,Baharampur,Murshidabad,Adhir Ranjan Chowdhury,Indian National Congress,73540,0,224244,2,INC
+72,Baharampur,Murshidabad,Others (3rd place onwards),Others,59616,0,224244,3,OTHER
+73,Hariharpara,Murshidabad,Niamot Sheikh,All India Trinamool Congress,80338,0,235319,1,AITC
+73,Hariharpara,Murshidabad,Bijoy Sekh,Aam Janata Unnayan Party,67673,0,235319,2,AJUP
+73,Hariharpara,Murshidabad,Others (3rd place onwards),Others,87308,0,235319,3,OTHER
+74,Naoda,Murshidabad,Humayun Kabir,Aam Janata Unnayan Party,86463,0,221586,1,AJUP
+74,Naoda,Murshidabad,Rana Mondal,Bharatiya Janata Party,58520,0,221586,2,BJP
+74,Naoda,Murshidabad,Others (3rd place onwards),Others,76603,0,221586,3,OTHER
+75,Domkal,Murshidabad,Md. Mostafijur Rahman,Communist Party of India (Marxist),107882,0,257783,1,CPM
+75,Domkal,Murshidabad,Humayun Kabir,All India Trinamool Congress,91586,0,257783,2,AITC
+75,Domkal,Murshidabad,Others (3rd place onwards),Others,58315,0,257783,3,OTHER
+76,Jalangi,Murshidabad,Babar Ali,All India Trinamool Congress,88684,0,253310,1,AITC
+76,Jalangi,Murshidabad,Ianus Ali Sarkar,Communist Party of India (Marxist),67168,0,253310,2,CPM
+76,Jalangi,Murshidabad,Others (3rd place onwards),Others,97458,0,253310,3,OTHER
+77,Karimpur,Nadia,Samarendranath Ghosh,Bharatiya Janata Party,105234,0,240920,1,BJP
+77,Karimpur,Nadia,Soham Chakraborty,All India Trinamool Congress,95049,0,240920,2,AITC
+77,Karimpur,Nadia,Others (3rd place onwards),Others,40637,0,240920,3,OTHER
+78,Tehatta,Nadia,Subrata Kabiraj,Bharatiya Janata Party,112138,0,233572,1,BJP
+78,Tehatta,Nadia,Dilip Kumar Poddar,All India Trinamool Congress,83885,0,233572,2,AITC
+78,Tehatta,Nadia,Others (3rd place onwards),Others,37549,0,233572,3,OTHER
+79,Palashipara,Nadia,Rukbanur Rahman,All India Trinamool Congress,89241,0,214625,1,AITC
+79,Palashipara,Nadia,Anima Dutta,Bharatiya Janata Party,77187,0,214625,2,BJP
+79,Palashipara,Nadia,Others (3rd place onwards),Others,48197,0,214625,3,OTHER
+80,Kaliganj,Nadia,Alifa Ahmed,All India Trinamool Congress,89292,0,219014,1,AITC
+80,Kaliganj,Nadia,Bapan Ghosh,Bharatiya Janata Party,79120,0,219014,2,BJP
+80,Kaliganj,Nadia,Others (3rd place onwards),Others,50602,0,219014,3,OTHER
+81,Nakashipara,Nadia,Shantanu Dey,Bharatiya Janata Party,100600,0,205937,1,BJP
+81,Nakashipara,Nadia,Kallol Khan,All India Trinamool Congress,83273,0,205937,2,AITC
+81,Nakashipara,Nadia,Others (3rd place onwards),Others,22064,0,205937,3,OTHER
+82,Chapra,Nadia,Jeber Sekh,All India Trinamool Congress,97085,0,210779,1,AITC
+82,Chapra,Nadia,Saikat Sarkar,Bharatiya Janata Party,66305,0,210779,2,BJP
+82,Chapra,Nadia,Others (3rd place onwards),Others,47389,0,210779,3,OTHER
+83,Krishnanagar Uttar,Nadia,Tarak Nath Chatterjee,Bharatiya Janata Party,133211,0,202049,1,BJP
+83,Krishnanagar Uttar,Nadia,Somnath Dutta,All India Trinamool Congress,54850,0,202049,2,AITC
+83,Krishnanagar Uttar,Nadia,Others (3rd place onwards),Others,13988,0,202049,3,OTHER
+84,Nabadwip,Nadia,Srutisekhar Goswami,Bharatiya Janata Party,108631,0,218178,1,BJP
+84,Nabadwip,Nadia,Pundarikakshya Saha,All India Trinamool Congress,87187,0,218178,2,AITC
+84,Nabadwip,Nadia,Others (3rd place onwards),Others,22360,0,218178,3,OTHER
+85,Krishnanagar Dakshin,Nadia,Sadhan Ghosh,Bharatiya Janata Party,102862,0,197091,1,BJP
+85,Krishnanagar Dakshin,Nadia,Ujjal Biswas,All India Trinamool Congress,75061,0,197091,2,AITC
+85,Krishnanagar Dakshin,Nadia,Others (3rd place onwards),Others,19168,0,197091,3,OTHER
+86,Santipur,Nadia,Swapan Kumar Das,Bharatiya Janata Party,117941,0,214985,1,BJP
+86,Santipur,Nadia,Braja Kishore Goswami,All India Trinamool Congress,72565,0,214985,2,AITC
+86,Santipur,Nadia,Others (3rd place onwards),Others,24479,0,214985,3,OTHER
+87,Ranaghat Uttar Paschim,Nadia,Parthasarathi Chatterjee,Bharatiya Janata Party,129046,0,217139,1,BJP
+87,Ranaghat Uttar Paschim,Nadia,Tapas Kumar Ghosh,All India Trinamool Congress,71495,0,217139,2,AITC
+87,Ranaghat Uttar Paschim,Nadia,Others (3rd place onwards),Others,16598,0,217139,3,OTHER
+88,Krishnaganj (SC),Nadia,Sukanta Biswas,Bharatiya Janata Party,139838,0,232482,1,BJP
+88,Krishnaganj (SC),Nadia,Samir Kumar Poddar,All India Trinamool Congress,78939,0,232482,2,AITC
+88,Krishnaganj (SC),Nadia,Others (3rd place onwards),Others,13705,0,232482,3,OTHER
+89,Ranaghat Uttar Purba (SC),Nadia,Ashim Biswas,Bharatiya Janata Party,126235,0,211413,1,BJP
+89,Ranaghat Uttar Purba (SC),Nadia,Barnali Dey Roy,All India Trinamool Congress,74492,0,211413,2,AITC
+89,Ranaghat Uttar Purba (SC),Nadia,Others (3rd place onwards),Others,10686,0,211413,3,OTHER
+90,Ranaghat Dakshin (SC),Nadia,Ashim Kumar Biswas,Bharatiya Janata Party,140010,0,232691,1,BJP
+90,Ranaghat Dakshin (SC),Nadia,Sougata Kumar Burman,All India Trinamool Congress,75546,0,232691,2,AITC
+90,Ranaghat Dakshin (SC),Nadia,Others (3rd place onwards),Others,17135,0,232691,3,OTHER
+91,Chakdaha,Nadia,Bankim Chandra Ghosh,Bharatiya Janata Party,115433,0,210721,1,BJP
+91,Chakdaha,Nadia,Subhankar Singha,All India Trinamool Congress,78488,0,210721,2,AITC
+91,Chakdaha,Nadia,Others (3rd place onwards),Others,16800,0,210721,3,OTHER
+92,Kalyani (SC),Nadia,Anupam Biswas,Bharatiya Janata Party,114469,0,215491,1,BJP
+92,Kalyani (SC),Nadia,Atindra Nath Mondal,All India Trinamool Congress,79677,0,215491,2,AITC
+92,Kalyani (SC),Nadia,Others (3rd place onwards),Others,21345,0,215491,3,OTHER
+93,Haringhata (SC),Nadia,Asim Kumar Sarkar,Bharatiya Janata Party,107900,0,212737,1,BJP
+93,Haringhata (SC),Nadia,Rajib Biswas,All India Trinamool Congress,85845,0,212737,2,AITC
+93,Haringhata (SC),Nadia,Others (3rd place onwards),Others,18992,0,212737,3,OTHER
+94,Bagdah (SC),North 24 Parganas,Soma Thakur,Bharatiya Janata Party,121307,0,217240,1,BJP
+94,Bagdah (SC),North 24 Parganas,Madhuparna Thakur,All India Trinamool Congress,86691,0,217240,2,AITC
+94,Bagdah (SC),North 24 Parganas,Others (3rd place onwards),Others,9242,0,217240,3,OTHER
+95,Bangaon Uttar (SC),North 24 Parganas,Ashok Kirtania,Bharatiya Janata Party,119317,0,211330,1,BJP
+95,Bangaon Uttar (SC),North 24 Parganas,Biswajit Das,All India Trinamool Congress,78647,0,211330,2,AITC
+95,Bangaon Uttar (SC),North 24 Parganas,Others (3rd place onwards),Others,13366,0,211330,3,OTHER
+96,Bangaon Dakshin (SC),North 24 Parganas,Swapan Majumder,Bharatiya Janata Party,119399,0,212189,1,BJP
+96,Bangaon Dakshin (SC),North 24 Parganas,Rituparna Addhya,All India Trinamool Congress,81585,0,212189,2,AITC
+96,Bangaon Dakshin (SC),North 24 Parganas,Others (3rd place onwards),Others,11205,0,212189,3,OTHER
+97,Gaighata (SC),North 24 Parganas,Subrata Thakur,Bharatiya Janata Party,121322,0,209212,1,BJP
+97,Gaighata (SC),North 24 Parganas,Narottam Biswas,All India Trinamool Congress,73639,0,209212,2,AITC
+97,Gaighata (SC),North 24 Parganas,Others (3rd place onwards),Others,14251,0,209212,3,OTHER
+98,Swarupnagar (SC),North 24 Parganas,Bina Mondal,All India Trinamool Congress,94813,0,218111,1,AITC
+98,Swarupnagar (SC),North 24 Parganas,Tarak Saha,Bharatiya Janata Party,78796,0,218111,2,BJP
+98,Swarupnagar (SC),North 24 Parganas,Others (3rd place onwards),Others,44502,0,218111,3,OTHER
+99,Baduria,North 24 Parganas,Burhanul Mokaddin,All India Trinamool Congress,103334,0,227358,1,AITC
+99,Baduria,North 24 Parganas,Sukriti Kumar Sarkar,Bharatiya Janata Party,63273,0,227358,2,BJP
+99,Baduria,North 24 Parganas,Others (3rd place onwards),Others,60751,0,227358,3,OTHER
+100,Habra,North 24 Parganas,Debdas Mondal,Bharatiya Janata Party,104645,0,198718,1,BJP
+100,Habra,North 24 Parganas,Jyotipriya Mallick,All India Trinamool Congress,73183,0,198718,2,AITC
+100,Habra,North 24 Parganas,Others (3rd place onwards),Others,20890,0,198718,3,OTHER
+101,Ashokenagar,North 24 Parganas,Dr. Sumay Hira,Bharatiya Janata Party,96807,0,219766,1,BJP
+101,Ashokenagar,North 24 Parganas,Narayan Goswami,All India Trinamool Congress,87399,0,219766,2,AITC
+101,Ashokenagar,North 24 Parganas,Others (3rd place onwards),Others,35560,0,219766,3,OTHER
+102,Amdanga,North 24 Parganas,Mohammad Kasem Siddique,All India Trinamool Congress,81670,0,213516,1,AITC
+102,Amdanga,North 24 Parganas,Arindam Dey,Bharatiya Janata Party,78675,0,213516,2,BJP
+102,Amdanga,North 24 Parganas,Others (3rd place onwards),Others,53171,0,213516,3,OTHER
+103,Bijpur,North 24 Parganas,Sudipta Das,Bharatiya Janata Party,71799,0,144873,1,BJP
+103,Bijpur,North 24 Parganas,Subodh Adhikary,All India Trinamool Congress,58456,0,144873,2,AITC
+103,Bijpur,North 24 Parganas,Others (3rd place onwards),Others,14618,0,144873,3,OTHER
+104,Naihati,North 24 Parganas,Sumitro Chatterjee,Bharatiya Janata Party,77484,0,157648,1,BJP
+104,Naihati,North 24 Parganas,Sanat Dey,All India Trinamool Congress,67054,0,157648,2,AITC
+104,Naihati,North 24 Parganas,Others (3rd place onwards),Others,13110,0,157648,3,OTHER
+105,Bhatpara,North 24 Parganas,Pawan Kumar Singh,Bharatiya Janata Party,61683,0,106313,1,BJP
+105,Bhatpara,North 24 Parganas,Amit Gupta,All India Trinamool Congress,38876,0,106313,2,AITC
+105,Bhatpara,North 24 Parganas,Others (3rd place onwards),Others,5754,0,106313,3,OTHER
+106,Jagatdal,North 24 Parganas,Rajesh Kumar,Bharatiya Janata Party,94351,0,183206,1,BJP
+106,Jagatdal,North 24 Parganas,Somenath Shyam Ichini,All India Trinamool Congress,73442,0,183206,2,AITC
+106,Jagatdal,North 24 Parganas,Others (3rd place onwards),Others,15413,0,183206,3,OTHER
+107,Noapara,North 24 Parganas,Arjun Singh,Bharatiya Janata Party,94415,0,195193,1,BJP
+107,Noapara,North 24 Parganas,Trinankur Bhattacharjee,All India Trinamool Congress,76759,0,195193,2,AITC
+107,Noapara,North 24 Parganas,Others (3rd place onwards),Others,24019,0,195193,3,OTHER
+108,Barrackpur,North 24 Parganas,Kaustuv Bagchi,Bharatiya Janata Party,78466,0,154918,1,BJP
+108,Barrackpur,North 24 Parganas,Raj Chakraborty,All India Trinamool Congress,62644,0,154918,2,AITC
+108,Barrackpur,North 24 Parganas,Others (3rd place onwards),Others,13808,0,154918,3,OTHER
+109,Khardaha,North 24 Parganas,Kalyan Chakraborti,Bharatiya Janata Party,97752,0,196486,1,BJP
+109,Khardaha,North 24 Parganas,Devadeep Purohit,All India Trinamool Congress,73266,0,196486,2,AITC
+109,Khardaha,North 24 Parganas,Others (3rd place onwards),Others,25468,0,196486,3,OTHER
+110,Dum Dum Uttar,North 24 Parganas,Sourav Sikdar,Bharatiya Janata Party,103284,0,223365,1,BJP
+110,Dum Dum Uttar,North 24 Parganas,Chandrima Bhattacharya,All India Trinamool Congress,76880,0,223365,2,AITC
+110,Dum Dum Uttar,North 24 Parganas,Others (3rd place onwards),Others,43201,0,223365,3,OTHER
+111,Panihati,North 24 Parganas,Ratna Debnath,Bharatiya Janata Party,87977,0,174974,1,BJP
+111,Panihati,North 24 Parganas,Tirthankar Ghosh,All India Trinamool Congress,59141,0,174974,2,AITC
+111,Panihati,North 24 Parganas,Others (3rd place onwards),Others,27856,0,174974,3,OTHER
+112,Kamarhati,North 24 Parganas,Madan Mitra,All India Trinamool Congress,64817,0,148289,1,AITC
+112,Kamarhati,North 24 Parganas,Arup Choudhury,Bharatiya Janata Party,59171,0,148289,2,BJP
+112,Kamarhati,North 24 Parganas,Others (3rd place onwards),Others,24301,0,148289,3,OTHER
+113,Baranagar,North 24 Parganas,Sajal Ghosh,Bharatiya Janata Party,81730,0,169354,1,BJP
+113,Baranagar,North 24 Parganas,Sayantika Banerjee,All India Trinamool Congress,64774,0,169354,2,AITC
+113,Baranagar,North 24 Parganas,Others (3rd place onwards),Others,22850,0,169354,3,OTHER
+114,Dum Dum,North 24 Parganas,Arijit Bakshi,Bharatiya Janata Party,99181,0,198085,1,BJP
+114,Dum Dum,North 24 Parganas,Bratya Basu,All India Trinamool Congress,73908,0,198085,2,AITC
+114,Dum Dum,North 24 Parganas,Others (3rd place onwards),Others,24996,0,198085,3,OTHER
+115,Rajarhat New Town,North 24 Parganas,Piyush Kanodia,Bharatiya Janata Party,106564,0,252581,1,BJP
+115,Rajarhat New Town,North 24 Parganas,Tapash Chatterjee,All India Trinamool Congress,106248,0,252581,2,AITC
+115,Rajarhat New Town,North 24 Parganas,Others (3rd place onwards),Others,39769,0,252581,3,OTHER
+116,Bidhannagar,North 24 Parganas,Sharadwat Mukherjee,Bharatiya Janata Party,97979,0,177498,1,BJP
+116,Bidhannagar,North 24 Parganas,Sujit Bose,All India Trinamool Congress,60649,0,177498,2,AITC
+116,Bidhannagar,North 24 Parganas,Others (3rd place onwards),Others,18870,0,177498,3,OTHER
+117,Rajarhat Gopalpur,North 24 Parganas,Tarunjyoti Tewari,Bharatiya Janata Party,101277,0,195742,1,BJP
+117,Rajarhat Gopalpur,North 24 Parganas,Aditi Munshi,All India Trinamool Congress,73520,0,195742,2,AITC
+117,Rajarhat Gopalpur,North 24 Parganas,Others (3rd place onwards),Others,20945,0,195742,3,OTHER
+118,Madhyamgram,North 24 Parganas,Rathin Ghosh,All India Trinamool Congress,95995,0,232941,1,AITC
+118,Madhyamgram,North 24 Parganas,Anindya Banerjee,Bharatiya Janata Party,93596,0,232941,2,BJP
+118,Madhyamgram,North 24 Parganas,Others (3rd place onwards),Others,43350,0,232941,3,OTHER
+119,Barasat,North 24 Parganas,Sankar Chatterjee,Bharatiya Janata Party,122171,0,236582,1,BJP
+119,Barasat,North 24 Parganas,Sabyasachi Dutta,All India Trinamool Congress,87613,0,236582,2,AITC
+119,Barasat,North 24 Parganas,Others (3rd place onwards),Others,26798,0,236582,3,OTHER
+120,Deganga,North 24 Parganas,Anisur Rahaman Bidesh,All India Trinamool Congress,101114,0,233466,1,AITC
+120,Deganga,North 24 Parganas,Md Mofidul Hoque Sahaji,Indian Secular Front,83296,0,233466,2,ISF
+120,Deganga,North 24 Parganas,Others (3rd place onwards),Others,49056,0,233466,3,OTHER
+121,Haroa,North 24 Parganas,Abdul Matin Muhammad,All India Trinamool Congress,117591,0,237462,1,AITC
+121,Haroa,North 24 Parganas,Piyarul Islam,Indian Secular Front,68250,0,237462,2,ISF
+121,Haroa,North 24 Parganas,Others (3rd place onwards),Others,51621,0,237462,3,OTHER
+122,Minakhan (SC),North 24 Parganas,Usha Rani Mondal,All India Trinamool Congress,92079,0,215844,1,AITC
+122,Minakhan (SC),North 24 Parganas,Rudrendra Patra,Bharatiya Janata Party,59787,0,215844,2,BJP
+122,Minakhan (SC),North 24 Parganas,Others (3rd place onwards),Others,63978,0,215844,3,OTHER
+123,Sandeshkhali (ST),North 24 Parganas,Sanat Sardar,Bharatiya Janata Party,107189,0,216194,1,BJP
+123,Sandeshkhali (ST),North 24 Parganas,Jharna Sardar,All India Trinamool Congress,89679,0,216194,2,AITC
+123,Sandeshkhali (ST),North 24 Parganas,Others (3rd place onwards),Others,19326,0,216194,3,OTHER
+124,Basirhat Dakshin,North 24 Parganas,Surajit Mitra,All India Trinamool Congress,112965,0,250532,1,AITC
+124,Basirhat Dakshin,North 24 Parganas,Sourya Banerjee,Bharatiya Janata Party,103421,0,250532,2,BJP
+124,Basirhat Dakshin,North 24 Parganas,Others (3rd place onwards),Others,34146,0,250532,3,OTHER
+125,Basirhat Uttar,North 24 Parganas,Md. Tauseffur Rahman,All India Trinamool Congress,115503,0,238544,1,AITC
+125,Basirhat Uttar,North 24 Parganas,Md. Musa Karemulla,Indian Secular Front,58233,0,238544,2,ISF
+125,Basirhat Uttar,North 24 Parganas,Others (3rd place onwards),Others,64808,0,238544,3,OTHER
+126,Hingalganj (SC),North 24 Parganas,Rekha Patra,Bharatiya Janata Party,100207,0,207082,1,BJP
+126,Hingalganj (SC),North 24 Parganas,Ananda Sarkar,All India Trinamool Congress,94786,0,207082,2,AITC
+126,Hingalganj (SC),North 24 Parganas,Others (3rd place onwards),Others,12089,0,207082,3,OTHER
+127,Gosaba (SC),South 24 Parganas,Bikarna Naskar,Bharatiya Janata Party,108492,0,211321,1,BJP
+127,Gosaba (SC),South 24 Parganas,Subrata Mondal,All India Trinamool Congress,92392,0,211321,2,AITC
+127,Gosaba (SC),South 24 Parganas,Others (3rd place onwards),Others,10437,0,211321,3,OTHER
+128,Basanti (SC),South 24 Parganas,Nilima Mistry Bishal,All India Trinamool Congress,127495,0,231851,1,AITC
+128,Basanti (SC),South 24 Parganas,Bikash Sardar,Bharatiya Janata Party,71314,0,231851,2,BJP
+128,Basanti (SC),South 24 Parganas,Others (3rd place onwards),Others,33042,0,231851,3,OTHER
+129,Kultali (SC),South 24 Parganas,Ganesh Chandra Mondal,All India Trinamool Congress,146435,0,253567,1,AITC
+129,Kultali (SC),South 24 Parganas,Madhabi Mahalder,Bharatiya Janata Party,87159,0,253567,2,BJP
+129,Kultali (SC),South 24 Parganas,Others (3rd place onwards),Others,19973,0,253567,3,OTHER
+130,Patharpratima,South 24 Parganas,Samir Kumar Jana,All India Trinamool Congress,117164,0,246039,1,AITC
+130,Patharpratima,South 24 Parganas,Asit Kumar Haldar,Bharatiya Janata Party,112291,0,246039,2,BJP
+130,Patharpratima,South 24 Parganas,Others (3rd place onwards),Others,16584,0,246039,3,OTHER
+131,Kakdwip,South 24 Parganas,Dipankar Jana,Bharatiya Janata Party,109373,0,231281,1,BJP
+131,Kakdwip,South 24 Parganas,Manturam Pakhira,All India Trinamool Congress,104613,0,231281,2,AITC
+131,Kakdwip,South 24 Parganas,Others (3rd place onwards),Others,17295,0,231281,3,OTHER
+132,Sagar,South 24 Parganas,Sumanta Mandal,Bharatiya Janata Party,127802,0,258082,1,BJP
+132,Sagar,South 24 Parganas,Bankim Chandra Hazra,All India Trinamool Congress,119921,0,258082,2,AITC
+132,Sagar,South 24 Parganas,Others (3rd place onwards),Others,10359,0,258082,3,OTHER
+133,Kulpi,South 24 Parganas,Barnali Dhara,All India Trinamool Congress,91266,0,207706,1,AITC
+133,Kulpi,South 24 Parganas,Abani Naskar,Bharatiya Janata Party,80883,0,207706,2,BJP
+133,Kulpi,South 24 Parganas,Others (3rd place onwards),Others,35557,0,207706,3,OTHER
+134,Raidighi,South 24 Parganas,Tapas Mondal,All India Trinamool Congress,118991,0,257779,1,AITC
+134,Raidighi,South 24 Parganas,Palash Rana,Bharatiya Janata Party,113034,0,257779,2,BJP
+134,Raidighi,South 24 Parganas,Others (3rd place onwards),Others,25754,0,257779,3,OTHER
+135,Mandirbazar (SC),South 24 Parganas,Joydeb Halder,All India Trinamool Congress,93686,0,213213,1,AITC
+135,Mandirbazar (SC),South 24 Parganas,Mallika Paik,Bharatiya Janata Party,91691,0,213213,2,BJP
+135,Mandirbazar (SC),South 24 Parganas,Others (3rd place onwards),Others,27836,0,213213,3,OTHER
+136,Jaynagar (SC),South 24 Parganas,Biswanath Das,All India Trinamool Congress,108194,0,219105,1,AITC
+136,Jaynagar (SC),South 24 Parganas,Aloke Halder,Bharatiya Janata Party,81844,0,219105,2,BJP
+136,Jaynagar (SC),South 24 Parganas,Others (3rd place onwards),Others,29067,0,219105,3,OTHER
+137,Baruipur Purba (SC),South 24 Parganas,Bivas Sardar,All India Trinamool Congress,120987,0,237322,1,AITC
+137,Baruipur Purba (SC),South 24 Parganas,Tumpa Sardar,Bharatiya Janata Party,89172,0,237322,2,BJP
+137,Baruipur Purba (SC),South 24 Parganas,Others (3rd place onwards),Others,27163,0,237322,3,OTHER
+138,Canning Paschim (SC),South 24 Parganas,Paresh Ram Das,All India Trinamool Congress,120548,0,230670,1,AITC
+138,Canning Paschim (SC),South 24 Parganas,Prasanta Bayen,Bharatiya Janata Party,79883,0,230670,2,BJP
+138,Canning Paschim (SC),South 24 Parganas,Others (3rd place onwards),Others,30239,0,230670,3,OTHER
+139,Canning Purba,South 24 Parganas,Md Baharul Islam,All India Trinamool Congress,148687,0,241650,1,AITC
+139,Canning Purba,South 24 Parganas,Arabul Islam,Indian Secular Front,56733,0,241650,2,ISF
+139,Canning Purba,South 24 Parganas,Others (3rd place onwards),Others,36230,0,241650,3,OTHER
+140,Baruipur Paschim,South 24 Parganas,Biman Banerjee,All India Trinamool Congress,104781,0,221010,1,AITC
+140,Baruipur Paschim,South 24 Parganas,Biswajit Paul,Bharatiya Janata Party,86919,0,221010,2,BJP
+140,Baruipur Paschim,South 24 Parganas,Others (3rd place onwards),Others,29310,0,221010,3,OTHER
+141,Magrahat Purba (SC),South 24 Parganas,Sarmistha Purkait,All India Trinamool Congress,108412,0,222156,1,AITC
+141,Magrahat Purba (SC),South 24 Parganas,Uttam Kumar Banik,Bharatiya Janata Party,76805,0,222156,2,BJP
+141,Magrahat Purba (SC),South 24 Parganas,Others (3rd place onwards),Others,36939,0,222156,3,OTHER
+142,Magrahat Paschim,South 24 Parganas,Md. Samim Ahamed Molla,All India Trinamool Congress,113834,0,205365,1,AITC
+142,Magrahat Paschim,South 24 Parganas,Goursundar Ghosh,Bharatiya Janata Party,55331,0,205365,2,BJP
+142,Magrahat Paschim,South 24 Parganas,Others (3rd place onwards),Others,36200,0,205365,3,OTHER
+143,Diamond Harbour,South 24 Parganas,Pannalal Halder,All India Trinamool Congress,119320,0,232230,1,AITC
+143,Diamond Harbour,South 24 Parganas,Dipak Kumar Halder,Bharatiya Janata Party,88054,0,232230,2,BJP
+143,Diamond Harbour,South 24 Parganas,Others (3rd place onwards),Others,24856,0,232230,3,OTHER
+144,Falta,South 24 Parganas,,,0,0,0,1,OTHER
+144,Falta,South 24 Parganas,,,0,0,0,2,OTHER
+145,Satgachia,South 24 Parganas,Agniswar Naskar,Bharatiya Janata Party,111023,0,239377,1,BJP
+145,Satgachia,South 24 Parganas,Somashree Betal,All India Trinamool Congress,110622,0,239377,2,AITC
+145,Satgachia,South 24 Parganas,Others (3rd place onwards),Others,17732,0,239377,3,OTHER
+146,Bishnupur (SC),South 24 Parganas,Dilip Mondal,All India Trinamool Congress,132647,0,250608,1,AITC
+146,Bishnupur (SC),South 24 Parganas,Abhijit Sardar,Bharatiya Janata Party,95722,0,250608,2,BJP
+146,Bishnupur (SC),South 24 Parganas,Others (3rd place onwards),Others,22239,0,250608,3,OTHER
+147,Sonarpur Dakshin,South 24 Parganas,Roopa Ganguly,Bharatiya Janata Party,128970,0,246408,1,BJP
+147,Sonarpur Dakshin,South 24 Parganas,Arundhuti Maitra,All India Trinamool Congress,93188,0,246408,2,AITC
+147,Sonarpur Dakshin,South 24 Parganas,Others (3rd place onwards),Others,24250,0,246408,3,OTHER
+148,Bhangar,South 24 Parganas,Naushad Siddiqui,Indian Secular Front,126555,0,267389,1,ISF
+148,Bhangar,South 24 Parganas,Saokat Molla,All India Trinamool Congress,94467,0,267389,2,AITC
+148,Bhangar,South 24 Parganas,Others (3rd place onwards),Others,46367,0,267389,3,OTHER
+149,Kasba,South 24 Parganas,Javed Ahmed Khan,All India Trinamool Congress,117893,0,241189,1,AITC
+149,Kasba,South 24 Parganas,Sandeep Banerjee,Bharatiya Janata Party,96919,0,241189,2,BJP
+149,Kasba,South 24 Parganas,Others (3rd place onwards),Others,26377,0,241189,3,OTHER
+150,Jadavpur,South 24 Parganas,Sarbori Mukherjee,Bharatiya Janata Party,106199,0,231068,1,BJP
+150,Jadavpur,South 24 Parganas,Debabrata Majumdar,All India Trinamool Congress,78483,0,231068,2,AITC
+150,Jadavpur,South 24 Parganas,Others (3rd place onwards),Others,46386,0,231068,3,OTHER
+151,Sonarpur Uttar,South 24 Parganas,Debasish Dhar,Bharatiya Janata Party,119824,0,256418,1,BJP
+151,Sonarpur Uttar,South 24 Parganas,Firdousi Begum,All India Trinamool Congress,110017,0,256418,2,AITC
+151,Sonarpur Uttar,South 24 Parganas,Others (3rd place onwards),Others,26577,0,256418,3,OTHER
+152,Tollygunge,South 24 Parganas,Papiya Adhikari,Bharatiya Janata Party,88407,0,205645,1,BJP
+152,Tollygunge,South 24 Parganas,Aroop Biswas,All India Trinamool Congress,82394,0,205645,2,AITC
+152,Tollygunge,South 24 Parganas,Others (3rd place onwards),Others,34844,0,205645,3,OTHER
+153,Behala Purba,South 24 Parganas,Sankar Sikder,Bharatiya Janata Party,115502,0,234665,1,BJP
+153,Behala Purba,South 24 Parganas,Subhasish Chakraborty,All India Trinamool Congress,90365,0,234665,2,AITC
+153,Behala Purba,South 24 Parganas,Others (3rd place onwards),Others,28798,0,234665,3,OTHER
+154,Behala Paschim,South 24 Parganas,Indranil Khan,Bharatiya Janata Party,113502,0,239506,1,BJP
+154,Behala Paschim,South 24 Parganas,Ratna Chatterjee,All India Trinamool Congress,88472,0,239506,2,AITC
+154,Behala Paschim,South 24 Parganas,Others (3rd place onwards),Others,37532,0,239506,3,OTHER
+155,Maheshtala,South 24 Parganas,Subhasis Das,All India Trinamool Congress,116811,0,229807,1,AITC
+155,Maheshtala,South 24 Parganas,Tamanath Bhowmick,Bharatiya Janata Party,83898,0,229807,2,BJP
+155,Maheshtala,South 24 Parganas,Others (3rd place onwards),Others,29098,0,229807,3,OTHER
+156,Budge Budge,South 24 Parganas,Ashok Kumar Deb,All India Trinamool Congress,127091,0,218107,1,AITC
+156,Budge Budge,South 24 Parganas,Tarun Kumar Adak,Bharatiya Janata Party,80241,0,218107,2,BJP
+156,Budge Budge,South 24 Parganas,Others (3rd place onwards),Others,10775,0,218107,3,OTHER
+157,Metiaburuz,South 24 Parganas,Abdul Khaleque Molla,All India Trinamool Congress,124230,0,180070,1,AITC
+157,Metiaburuz,South 24 Parganas,Veer Bahadur Singh,Bharatiya Janata Party,36351,0,180070,2,BJP
+157,Metiaburuz,South 24 Parganas,Others (3rd place onwards),Others,19489,0,180070,3,OTHER
+158,Kolkata Port,Kolkata,Firhad Hakim,All India Trinamool Congress,101266,0,154770,1,AITC
+158,Kolkata Port,Kolkata,Rakesh Singh,Bharatiya Janata Party,45146,0,154770,2,BJP
+158,Kolkata Port,Kolkata,Others (3rd place onwards),Others,8358,0,154770,3,OTHER
+159,Bhabanipur,Kolkata,Suvendu Adhikari,Bharatiya Janata Party,73917,0,139413,1,BJP
+159,Bhabanipur,Kolkata,Mamata Banerjee,All India Trinamool Congress,58812,0,139413,2,AITC
+159,Bhabanipur,Kolkata,Others (3rd place onwards),Others,6684,0,139413,3,OTHER
+160,Rashbehari,Kolkata,Swapan Dasgupta,Bharatiya Janata Party,74123,0,138833,1,BJP
+160,Rashbehari,Kolkata,Debasish Kumar,All India Trinamool Congress,53258,0,138833,2,AITC
+160,Rashbehari,Kolkata,Others (3rd place onwards),Others,11452,0,138833,3,OTHER
+161,Ballygunge,Kolkata,Sovandeb Chattopadhyay,All India Trinamool Congress,108481,0,167383,1,AITC
+161,Ballygunge,Kolkata,Shatarupa,Bharatiya Janata Party,47005,0,167383,2,BJP
+161,Ballygunge,Kolkata,Others (3rd place onwards),Others,11897,0,167383,3,OTHER
+162,Chowrangee,Kolkata,Nayna Bandyopadhyay,All India Trinamool Congress,62938,0,110128,1,AITC
+162,Chowrangee,Kolkata,Santosh Pathak,Bharatiya Janata Party,40936,0,110128,2,BJP
+162,Chowrangee,Kolkata,Others (3rd place onwards),Others,6254,0,110128,3,OTHER
+163,Entally,Kolkata,Sandipan Saha,All India Trinamool Congress,94427,0,165198,1,AITC
+163,Entally,Kolkata,Priyanka Tibrewal,Bharatiya Janata Party,60421,0,165198,2,BJP
+163,Entally,Kolkata,Others (3rd place onwards),Others,10350,0,165198,3,OTHER
+164,Beleghata,Kolkata,Kunal Ghosh,All India Trinamool Congress,93757,0,174108,1,AITC
+164,Beleghata,Kolkata,Partha Chaudhury,Bharatiya Janata Party,65181,0,174108,2,BJP
+164,Beleghata,Kolkata,Others (3rd place onwards),Others,15170,0,174108,3,OTHER
+165,Jorasanko,Kolkata,Vijay Ojha,Bharatiya Janata Party,52668,0,106443,1,BJP
+165,Jorasanko,Kolkata,Vijay Upadhyay,All India Trinamool Congress,47071,0,106443,2,AITC
+165,Jorasanko,Kolkata,Others (3rd place onwards),Others,6704,0,106443,3,OTHER
+166,Shyampukur,Kolkata,Purnima Chakraborty,Bharatiya Janata Party,60248,0,116760,1,BJP
+166,Shyampukur,Kolkata,Shashi Panja,All India Trinamool Congress,45615,0,116760,2,AITC
+166,Shyampukur,Kolkata,Others (3rd place onwards),Others,10897,0,116760,3,OTHER
+167,Maniktala,Kolkata,Tapas Roy,Bharatiya Janata Party,76370,0,150720,1,BJP
+167,Maniktala,Kolkata,Shreya Pandey,All India Trinamool Congress,60726,0,150720,2,AITC
+167,Maniktala,Kolkata,Others (3rd place onwards),Others,13624,0,150720,3,OTHER
+168,Kashipur-Belgachhia,Kolkata,Ritesh Tiwari,Bharatiya Janata Party,68368,0,150557,1,BJP
+168,Kashipur-Belgachhia,Kolkata,Atin Ghosh,All India Trinamool Congress,66717,0,150557,2,AITC
+168,Kashipur-Belgachhia,Kolkata,Others (3rd place onwards),Others,15472,0,150557,3,OTHER
+169,Bally,Howrah,Sanjay Kumar Singh,Bharatiya Janata Party,57639,0,117847,1,BJP
+169,Bally,Howrah,Kailash Kumar Mishra,All India Trinamool Congress,45642,0,117847,2,AITC
+169,Bally,Howrah,Others (3rd place onwards),Others,14566,0,117847,3,OTHER
+170,Howrah Uttar,Howrah,Umesh Rai,Bharatiya Janata Party,67539,0,133056,1,BJP
+170,Howrah Uttar,Howrah,Gautam Chowdhuri,All India Trinamool Congress,56289,0,133056,2,AITC
+170,Howrah Uttar,Howrah,Others (3rd place onwards),Others,9228,0,133056,3,OTHER
+171,Howrah Madhya,Howrah,Arup Roy,All India Trinamool Congress,95948,0,193444,1,AITC
+171,Howrah Madhya,Howrah,Biplab Kumar Mondal,Bharatiya Janata Party,79865,0,193444,2,BJP
+171,Howrah Madhya,Howrah,Others (3rd place onwards),Others,17631,0,193444,3,OTHER
+172,Shibpur,Howrah,Rudranil Ghosh,Bharatiya Janata Party,89615,0,181333,1,BJP
+172,Shibpur,Howrah,Rana Chatterjee,All India Trinamool Congress,73557,0,181333,2,AITC
+172,Shibpur,Howrah,Others (3rd place onwards),Others,18161,0,181333,3,OTHER
+173,Howrah Dakshin,Howrah,Nandita Chowdhury,All India Trinamool Congress,100540,0,222041,1,AITC
+173,Howrah Dakshin,Howrah,Shyamal Kumar Hati,Bharatiya Janata Party,92712,0,222041,2,BJP
+173,Howrah Dakshin,Howrah,Others (3rd place onwards),Others,28789,0,222041,3,OTHER
+174,Sankrail (SC),Howrah,Priya Paul,All India Trinamool Congress,105412,0,229206,1,AITC
+174,Sankrail (SC),Howrah,Barnali Dhali Naskar,Bharatiya Janata Party,88672,0,229206,2,BJP
+174,Sankrail (SC),Howrah,Others (3rd place onwards),Others,35122,0,229206,3,OTHER
+175,Panchla,Howrah,Gulsan Mullick,All India Trinamool Congress,123967,0,235142,1,AITC
+175,Panchla,Howrah,Ranjan Paul,Bharatiya Janata Party,85647,0,235142,2,BJP
+175,Panchla,Howrah,Others (3rd place onwards),Others,25528,0,235142,3,OTHER
+176,Uluberia Purba,Howrah,Ritabrata Banerjee,All India Trinamool Congress,95633,0,208034,1,AITC
+176,Uluberia Purba,Howrah,Rudra Prasad Banerjee,Bharatiya Janata Party,83795,0,208034,2,BJP
+176,Uluberia Purba,Howrah,Others (3rd place onwards),Others,28606,0,208034,3,OTHER
+177,Uluberia Uttar (SC),Howrah,Chiran Bera,Bharatiya Janata Party,93320,0,203445,1,BJP
+177,Uluberia Uttar (SC),Howrah,Bimal Kumar Das,All India Trinamool Congress,89143,0,203445,2,AITC
+177,Uluberia Uttar (SC),Howrah,Others (3rd place onwards),Others,20982,0,203445,3,OTHER
+178,Uluberia Dakshin,Howrah,Pulak Roy,All India Trinamool Congress,109649,0,226267,1,AITC
+178,Uluberia Dakshin,Howrah,Swami Mangalanand Puri,Bharatiya Janata Party,92462,0,226267,2,BJP
+178,Uluberia Dakshin,Howrah,Others (3rd place onwards),Others,24156,0,226267,3,OTHER
+179,Shyampur,Howrah,Hiran Chatterjee,Bharatiya Janata Party,125651,0,244648,1,BJP
+179,Shyampur,Howrah,Nadebasi Jana,All India Trinamool Congress,103391,0,244648,2,AITC
+179,Shyampur,Howrah,Others (3rd place onwards),Others,15606,0,244648,3,OTHER
+180,Bagnan,Howrah,Arunava Sen,All India Trinamool Congress,105060,0,218420,1,AITC
+180,Bagnan,Howrah,Pramanshu Rana,Bharatiya Janata Party,93744,0,218420,2,BJP
+180,Bagnan,Howrah,Others (3rd place onwards),Others,19616,0,218420,3,OTHER
+181,Amta,Howrah,Amit Samanta,Bharatiya Janata Party,104649,0,236977,1,BJP
+181,Amta,Howrah,Sukanta Kumar Paul,All India Trinamool Congress,100195,0,236977,2,AITC
+181,Amta,Howrah,Others (3rd place onwards),Others,32133,0,236977,3,OTHER
+182,Udaynarayanpur,Howrah,Samir Kumar Panja,All India Trinamool Congress,105802,0,213612,1,AITC
+182,Udaynarayanpur,Howrah,Probhakar Pandit,Bharatiya Janata Party,93575,0,213612,2,BJP
+182,Udaynarayanpur,Howrah,Others (3rd place onwards),Others,14235,0,213612,3,OTHER
+183,Jagatballavpur,Howrah,Anupam Ghosh,Bharatiya Janata Party,115608,0,252529,1,BJP
+183,Jagatballavpur,Howrah,Subir Chatterjee,All India Trinamool Congress,108937,0,252529,2,AITC
+183,Jagatballavpur,Howrah,Others (3rd place onwards),Others,27984,0,252529,3,OTHER
+184,Domjur,Howrah,Tapas Maity,All India Trinamool Congress,134036,0,254193,1,AITC
+184,Domjur,Howrah,Gobinda Hazra,Bharatiya Janata Party,91859,0,254193,2,BJP
+184,Domjur,Howrah,Others (3rd place onwards),Others,28298,0,254193,3,OTHER
+185,Uttarpara,Hooghly,Dipanjan Chakraborty,Bharatiya Janata Party,80612,0,205433,1,BJP
+185,Uttarpara,Hooghly,Sirsanya Bandhopadhyay,All India Trinamool Congress,70197,0,205433,2,AITC
+185,Uttarpara,Hooghly,Others (3rd place onwards),Others,54624,0,205433,3,OTHER
+186,Sreerampur,Hooghly,Bhaskar Bhattacharya,Bharatiya Janata Party,85644,0,186304,1,BJP
+186,Sreerampur,Hooghly,Tanmoy Ghosh,All India Trinamool Congress,76959,0,186304,2,AITC
+186,Sreerampur,Hooghly,Others (3rd place onwards),Others,23701,0,186304,3,OTHER
+187,Champdani,Hooghly,Dilip Singh,Bharatiya Janata Party,93704,0,204415,1,BJP
+187,Champdani,Hooghly,Arindam Guin,All India Trinamool Congress,90678,0,204415,2,AITC
+187,Champdani,Hooghly,Others (3rd place onwards),Others,20033,0,204415,3,OTHER
+188,Singur,Hooghly,Arup Kumar Das,Bharatiya Janata Party,113008,0,222588,1,BJP
+188,Singur,Hooghly,Becharam Manna,All India Trinamool Congress,91570,0,222588,2,AITC
+188,Singur,Hooghly,Others (3rd place onwards),Others,18010,0,222588,3,OTHER
+189,Chandannagar,Hooghly,Deepanjan Kumar Guha,Bharatiya Janata Party,86273,0,186900,1,BJP
+189,Chandannagar,Hooghly,Indranil Sen,All India Trinamool Congress,72832,0,186900,2,AITC
+189,Chandannagar,Hooghly,Others (3rd place onwards),Others,27795,0,186900,3,OTHER
+190,Chunchura,Hooghly,Subir Nag,Bharatiya Janata Party,137704,0,255196,1,BJP
+190,Chunchura,Hooghly,Debangshu Bhattacharya,All India Trinamool Congress,94269,0,255196,2,AITC
+190,Chunchura,Hooghly,Others (3rd place onwards),Others,23223,0,255196,3,OTHER
+191,Balagarh (SC),Hooghly,Sumana Sarkar,Bharatiya Janata Party,125624,0,226024,1,BJP
+191,Balagarh (SC),Hooghly,Ranjan Dhara,All India Trinamool Congress,83710,0,226024,2,AITC
+191,Balagarh (SC),Hooghly,Others (3rd place onwards),Others,16690,0,226024,3,OTHER
+192,Pandua,Hooghly,Tusar Kumar Majumdar,Bharatiya Janata Party,101349,0,233738,1,BJP
+192,Pandua,Hooghly,Samir Chakraborty,All India Trinamool Congress,96121,0,233738,2,AITC
+192,Pandua,Hooghly,Others (3rd place onwards),Others,36268,0,233738,3,OTHER
+193,Saptagram,Hooghly,Swaraj Ghosh,Bharatiya Janata Party,102414,0,196572,1,BJP
+193,Saptagram,Hooghly,Bidesh Ranjan Bose,All India Trinamool Congress,79125,0,196572,2,AITC
+193,Saptagram,Hooghly,Others (3rd place onwards),Others,15033,0,196572,3,OTHER
+194,Chanditala,Hooghly,Swati Khandoker,All India Trinamool Congress,107143,0,227480,1,AITC
+194,Chanditala,Hooghly,Debashish Mukherjee,Bharatiya Janata Party,87480,0,227480,2,BJP
+194,Chanditala,Hooghly,Others (3rd place onwards),Others,32857,0,227480,3,OTHER
+195,Jangipara,Hooghly,Prosenjit Bag,Bharatiya Janata Party,102409,0,232273,1,BJP
+195,Jangipara,Hooghly,Snehasis Chakraborty,All India Trinamool Congress,101457,0,232273,2,AITC
+195,Jangipara,Hooghly,Others (3rd place onwards),Others,28407,0,232273,3,OTHER
+196,Haripal,Hooghly,Madhumita Ghosh,Bharatiya Janata Party,113332,0,246000,1,BJP
+196,Haripal,Hooghly,Karabi Manna,All India Trinamool Congress,109844,0,246000,2,AITC
+196,Haripal,Hooghly,Others (3rd place onwards),Others,22824,0,246000,3,OTHER
+197,Dhanekhali (SC),Hooghly,Asima Patra,All India Trinamool Congress,123462,0,247667,1,AITC
+197,Dhanekhali (SC),Hooghly,Barnali Das,Bharatiya Janata Party,110405,0,247667,2,BJP
+197,Dhanekhali (SC),Hooghly,Others (3rd place onwards),Others,13800,0,247667,3,OTHER
+198,Tarakeswar,Hooghly,Santu Pan,Bharatiya Janata Party,116901,0,221571,1,BJP
+198,Tarakeswar,Hooghly,Ramendu Sinharay,All India Trinamool Congress,85902,0,221571,2,AITC
+198,Tarakeswar,Hooghly,Others (3rd place onwards),Others,18768,0,221571,3,OTHER
+199,Pursurah,Hooghly,Biman Ghosh,Bharatiya Janata Party,138821,0,240925,1,BJP
+199,Pursurah,Hooghly,Partha Hazari,All India Trinamool Congress,85368,0,240925,2,AITC
+199,Pursurah,Hooghly,Others (3rd place onwards),Others,16736,0,240925,3,OTHER
+200,Arambagh (SC),Hooghly,Hemanta Bag,Bharatiya Janata Party,123000,0,235858,1,BJP
+200,Arambagh (SC),Hooghly,Mita Bag,All India Trinamool Congress,94041,0,235858,2,AITC
+200,Arambagh (SC),Hooghly,Others (3rd place onwards),Others,18817,0,235858,3,OTHER
+201,Goghat (SC),Hooghly,Prasanta Digar,Bharatiya Janata Party,134498,0,234358,1,BJP
+201,Goghat (SC),Hooghly,Nirmal Maji,All India Trinamool Congress,84916,0,234358,2,AITC
+201,Goghat (SC),Hooghly,Others (3rd place onwards),Others,14944,0,234358,3,OTHER
+202,Khanakul,Hooghly,Susanta Ghosh,Bharatiya Janata Party,126729,0,237143,1,BJP
+202,Khanakul,Hooghly,Palash Kumar Roy,All India Trinamool Congress,92246,0,237143,2,AITC
+202,Khanakul,Hooghly,Others (3rd place onwards),Others,18168,0,237143,3,OTHER
+203,Tamluk,Purba Medinipur,Hare Krishna Bera,Bharatiya Janata Party,136566,0,256944,1,BJP
+203,Tamluk,Purba Medinipur,Dipendra Narayan Roy,All India Trinamool Congress,101837,0,256944,2,AITC
+203,Tamluk,Purba Medinipur,Others (3rd place onwards),Others,18541,0,256944,3,OTHER
+204,Panskura Purba,Purba Medinipur,Subrata Maity,Bharatiya Janata Party,109264,0,220735,1,BJP
+204,Panskura Purba,Purba Medinipur,Ashim Kumar Maji,All India Trinamool Congress,91361,0,220735,2,AITC
+204,Panskura Purba,Purba Medinipur,Others (3rd place onwards),Others,20110,0,220735,3,OTHER
+205,Panskura Paschim,Purba Medinipur,Sintu Senapati,Bharatiya Janata Party,137919,0,258420,1,BJP
+205,Panskura Paschim,Purba Medinipur,Siraj Khan,All India Trinamool Congress,105352,0,258420,2,AITC
+205,Panskura Paschim,Purba Medinipur,Others (3rd place onwards),Others,15149,0,258420,3,OTHER
+206,Moyna,Purba Medinipur,Ashok Dinda,Bharatiya Janata Party,127166,0,246350,1,BJP
+206,Moyna,Purba Medinipur,Chandan Mondal,All India Trinamool Congress,110925,0,246350,2,AITC
+206,Moyna,Purba Medinipur,Others (3rd place onwards),Others,8259,0,246350,3,OTHER
+207,Nandakumar,Purba Medinipur,Nirmal Khanra,Bharatiya Janata Party,131476,0,249338,1,BJP
+207,Nandakumar,Purba Medinipur,Sukumar De,All India Trinamool Congress,100873,0,249338,2,AITC
+207,Nandakumar,Purba Medinipur,Others (3rd place onwards),Others,16989,0,249338,3,OTHER
+208,Mahisadal,Purba Medinipur,Subhas Chandra Panja,Bharatiya Janata Party,121584,0,238167,1,BJP
+208,Mahisadal,Purba Medinipur,Tilak Kumar Chakraborty,All India Trinamool Congress,95346,0,238167,2,AITC
+208,Mahisadal,Purba Medinipur,Others (3rd place onwards),Others,21237,0,238167,3,OTHER
+209,Haldia (SC),Purba Medinipur,Pradip Kumar Bijali,Bharatiya Janata Party,132183,0,239462,1,BJP
+209,Haldia (SC),Purba Medinipur,Tapasi Mondal,All India Trinamool Congress,83121,0,239462,2,AITC
+209,Haldia (SC),Purba Medinipur,Others (3rd place onwards),Others,24158,0,239462,3,OTHER
+210,Nandigram,Purba Medinipur,Suvendu Adhikari,Bharatiya Janata Party,127301,0,252732,1,BJP
+210,Nandigram,Purba Medinipur,Pabitra Kar,All India Trinamool Congress,117636,0,252732,2,AITC
+210,Nandigram,Purba Medinipur,Others (3rd place onwards),Others,7795,0,252732,3,OTHER
+211,Chandipur,Purba Medinipur,Pijush Kanti Das,Bharatiya Janata Party,126047,0,241979,1,BJP
+211,Chandipur,Purba Medinipur,Uttam Barik,All India Trinamool Congress,105777,0,241979,2,AITC
+211,Chandipur,Purba Medinipur,Others (3rd place onwards),Others,10155,0,241979,3,OTHER
+212,Patashpur,Purba Medinipur,Tapan Maity,Bharatiya Janata Party,116589,0,232064,1,BJP
+212,Patashpur,Purba Medinipur,Pijush Kanti Panda,All India Trinamool Congress,107538,0,232064,2,AITC
+212,Patashpur,Purba Medinipur,Others (3rd place onwards),Others,7937,0,232064,3,OTHER
+213,Kanthi Uttar,Purba Medinipur,Sumita Sinha,Bharatiya Janata Party,130088,0,249402,1,BJP
+213,Kanthi Uttar,Purba Medinipur,Debabsis Bhunya,All India Trinamool Congress,110033,0,249402,2,AITC
+213,Kanthi Uttar,Purba Medinipur,Others (3rd place onwards),Others,9281,0,249402,3,OTHER
+214,Bhagabanpur,Purba Medinipur,Santanu Pramanik,Bharatiya Janata Party,130586,0,247650,1,BJP
+214,Bhagabanpur,Purba Medinipur,Manab Kumar Parua,All India Trinamool Congress,109708,0,247650,2,AITC
+214,Bhagabanpur,Purba Medinipur,Others (3rd place onwards),Others,7356,0,247650,3,OTHER
+215,Khejuri (SC),Purba Medinipur,Subrata Paik,Bharatiya Janata Party,129875,0,236308,1,BJP
+215,Khejuri (SC),Purba Medinipur,Rabin Chandra Mondal,All India Trinamool Congress,97185,0,236308,2,AITC
+215,Khejuri (SC),Purba Medinipur,Others (3rd place onwards),Others,9248,0,236308,3,OTHER
+216,Kanthi Dakshin,Purba Medinipur,Arup Kumar Das,Bharatiya Janata Party,118219,0,212854,1,BJP
+216,Kanthi Dakshin,Purba Medinipur,Tarun Kumar Jana,All India Trinamool Congress,86747,0,212854,2,AITC
+216,Kanthi Dakshin,Purba Medinipur,Others (3rd place onwards),Others,7888,0,212854,3,OTHER
+217,Ramnagar,Purba Medinipur,Chandra Sekhar Mondal,Bharatiya Janata Party,131808,0,244860,1,BJP
+217,Ramnagar,Purba Medinipur,Akhil Giri,All India Trinamool Congress,104869,0,244860,2,AITC
+217,Ramnagar,Purba Medinipur,Others (3rd place onwards),Others,8183,0,244860,3,OTHER
+218,Egra,Purba Medinipur,Dibyendu Adhikari,Bharatiya Janata Party,142670,0,269392,1,BJP
+218,Egra,Purba Medinipur,Tarun Kumar Maity,All India Trinamool Congress,116978,0,269392,2,AITC
+218,Egra,Purba Medinipur,Others (3rd place onwards),Others,9744,0,269392,3,OTHER
+219,Dantan,Paschim Medinipur,Ajit Kumar Jana,Bharatiya Janata Party,110259,0,218378,1,BJP
+219,Dantan,Paschim Medinipur,Manik Maiti,All India Trinamool Congress,99883,0,218378,2,AITC
+219,Dantan,Paschim Medinipur,Others (3rd place onwards),Others,8236,0,218378,3,OTHER
+220,Nayagram (ST),Jhargram,Amiya Kisku,Bharatiya Janata Party,100857,0,207696,1,BJP
+220,Nayagram (ST),Jhargram,Dulal Murmu,All India Trinamool Congress,94433,0,207696,2,AITC
+220,Nayagram (ST),Jhargram,Others (3rd place onwards),Others,12406,0,207696,3,OTHER
+221,Gopiballavpur,Jhargram,Rajesh Mahata,Bharatiya Janata Party,114683,0,213364,1,BJP
+221,Gopiballavpur,Jhargram,Ajit Mahata,All India Trinamool Congress,88008,0,213364,2,AITC
+221,Gopiballavpur,Jhargram,Others (3rd place onwards),Others,10673,0,213364,3,OTHER
+222,Jhargram,Jhargram,Lakshmi Kanta Sau,Bharatiya Janata Party,120877,0,220941,1,BJP
+222,Jhargram,Jhargram,Mongal Saren,All India Trinamool Congress,82730,0,220941,2,AITC
+222,Jhargram,Jhargram,Others (3rd place onwards),Others,17334,0,220941,3,OTHER
+223,Keshiary (ST),Paschim Medinipur,Hemram Bhadra,Bharatiya Janata Party,113713,0,223844,1,BJP
+223,Keshiary (ST),Paschim Medinipur,Ramjiban Mandi,All India Trinamool Congress,97826,0,223844,2,AITC
+223,Keshiary (ST),Paschim Medinipur,Others (3rd place onwards),Others,12305,0,223844,3,OTHER
+224,Kharagpur Sadar,Paschim Medinipur,Dilip Ghosh,Bharatiya Janata Party,89885,0,161664,1,BJP
+224,Kharagpur Sadar,Paschim Medinipur,Pradip Sarkar,All India Trinamool Congress,59379,0,161664,2,AITC
+224,Kharagpur Sadar,Paschim Medinipur,Others (3rd place onwards),Others,12400,0,161664,3,OTHER
+225,Narayangarh,Paschim Medinipur,Giri Ramaprasad,Bharatiya Janata Party,116050,0,226439,1,BJP
+225,Narayangarh,Paschim Medinipur,Pratibha Maiti,All India Trinamool Congress,95683,0,226439,2,AITC
+225,Narayangarh,Paschim Medinipur,Others (3rd place onwards),Others,14706,0,226439,3,OTHER
+226,Sabang,Paschim Medinipur,Amal Kumar Panda,Bharatiya Janata Party,127783,0,257316,1,BJP
+226,Sabang,Paschim Medinipur,Manas Ranjan Bhunia,All India Trinamool Congress,116647,0,257316,2,AITC
+226,Sabang,Paschim Medinipur,Others (3rd place onwards),Others,12886,0,257316,3,OTHER
+227,Pingla,Paschim Medinipur,Swagata Manna,Bharatiya Janata Party,124189,0,242746,1,BJP
+227,Pingla,Paschim Medinipur,Ajit Maity,All India Trinamool Congress,105709,0,242746,2,AITC
+227,Pingla,Paschim Medinipur,Others (3rd place onwards),Others,12848,0,242746,3,OTHER
+228,Kharagpur,Paschim Medinipur,Dinen Roy,All India Trinamool Congress,98320,0,208570,1,AITC
+228,Kharagpur,Paschim Medinipur,Tapan Bhuya,All India Trinamool Congress,95448,0,208570,2,AITC
+228,Kharagpur,Paschim Medinipur,Others (3rd place onwards),Others,14802,0,208570,3,OTHER
+229,Debra,Paschim Medinipur,Subhasis Om,Bharatiya Janata Party,114463,0,217321,1,BJP
+229,Debra,Paschim Medinipur,Rajib Banerjee,All India Trinamool Congress,85662,0,217321,2,AITC
+229,Debra,Paschim Medinipur,Others (3rd place onwards),Others,17196,0,217321,3,OTHER
+230,Daspur,Paschim Medinipur,Tapan Kumar Dutta,Bharatiya Janata Party,133071,0,252028,1,BJP
+230,Daspur,Paschim Medinipur,Ashis Hudait,All India Trinamool Congress,100937,0,252028,2,AITC
+230,Daspur,Paschim Medinipur,Others (3rd place onwards),Others,18020,0,252028,3,OTHER
+231,Ghatal,Paschim Medinipur,Shital Kapat,Bharatiya Janata Party,131550,0,242042,1,BJP
+231,Ghatal,Paschim Medinipur,Shyamali Sardar,All India Trinamool Congress,93893,0,242042,2,AITC
+231,Ghatal,Paschim Medinipur,Others (3rd place onwards),Others,16599,0,242042,3,OTHER
+232,Chandrakona (SC),Paschim Medinipur,Sukanata Dolui,Bharatiya Janata Party,140517,0,264677,1,BJP
+232,Chandrakona (SC),Paschim Medinipur,Surjya Kanta Doloi,All India Trinamool Congress,107036,0,264677,2,AITC
+232,Chandrakona (SC),Paschim Medinipur,Others (3rd place onwards),Others,17124,0,264677,3,OTHER
+233,Garbeta,Paschim Medinipur,Pradeep Lodha,Bharatiya Janata Party,113752,0,222042,1,BJP
+233,Garbeta,Paschim Medinipur,Uttara Singha,All India Trinamool Congress,87257,0,222042,2,AITC
+233,Garbeta,Paschim Medinipur,Others (3rd place onwards),Others,21033,0,222042,3,OTHER
+234,Salboni,Paschim Medinipur,Biman Mahato,Bharatiya Janata Party,132856,0,266458,1,BJP
+234,Salboni,Paschim Medinipur,Srikanta Mahata,All India Trinamool Congress,117613,0,266458,2,AITC
+234,Salboni,Paschim Medinipur,Others (3rd place onwards),Others,15989,0,266458,3,OTHER
+235,Keshpur,Paschim Medinipur,Seuli Saha,All India Trinamool Congress,143123,0,253944,1,AITC
+235,Keshpur,Paschim Medinipur,Suvendu Samanta,Bharatiya Janata Party,93018,0,253944,2,BJP
+235,Keshpur,Paschim Medinipur,Others (3rd place onwards),Others,17803,0,253944,3,OTHER
+236,Medinipur,Paschim Medinipur,Shankar Guchhait,Bharatiya Janata Party,133041,0,244067,1,BJP
+236,Medinipur,Paschim Medinipur,Sujoy Hazra,All India Trinamool Congress,94294,0,244067,2,AITC
+236,Medinipur,Paschim Medinipur,Others (3rd place onwards),Others,16732,0,244067,3,OTHER
+237,Binpur (ST),Jhargram,Pranat Tudu,Bharatiya Janata Party,107238,0,208068,1,BJP
+237,Binpur (ST),Jhargram,Birbaha Hansda,All India Trinamool Congress,84261,0,208068,2,AITC
+237,Binpur (ST),Jhargram,Others (3rd place onwards),Others,16569,0,208068,3,OTHER
+238,Bandwan (ST),Purulia,Labsen Baskey,Bharatiya Janata Party,134080,0,266190,1,BJP
+238,Bandwan (ST),Purulia,Rajib Lochan Saren,All India Trinamool Congress,104503,0,266190,2,AITC
+238,Bandwan (ST),Purulia,Others (3rd place onwards),Others,27607,0,266190,3,OTHER
+239,Balarampur,Purulia,Jaladhar Mahato,Bharatiya Janata Party,118421,0,118421,1,BJP
+239,Balarampur,Purulia,Shantiram Mahato,All India Trinamool Congress,0,0,118421,2,AITC
+240,Baghmundi,Purulia,Rahidas Mahato,Bharatiya Janata Party,112663,0,112663,1,BJP
+240,Baghmundi,Purulia,Sushanta Mahato,All India Trinamool Congress,0,0,112663,2,AITC
+241,Joypur,Purulia,Biswajit Mahato,Bharatiya Janata Party,104668,0,104668,1,BJP
+241,Joypur,Purulia,Arjun Mahato,All India Trinamool Congress,0,0,104668,2,AITC
+242,Purulia,Purulia,Sudip Kumar Mukherjee,Bharatiya Janata Party,128454,0,128454,1,BJP
+242,Purulia,Purulia,Sujoy Banerjee,All India Trinamool Congress,0,0,128454,2,AITC
+243,Manbazar (ST),Purulia,Mayna Murmu,Bharatiya Janata Party,120487,0,120487,1,BJP
+243,Manbazar (ST),Purulia,Sandhya Rani Tudu,All India Trinamool Congress,0,0,120487,2,AITC
+244,Kashipur,Purulia,Kamalakanta Hansda,Bharatiya Janata Party,106571,0,106571,1,BJP
+244,Kashipur,Purulia,Soumen Beltharia,All India Trinamool Congress,0,0,106571,2,AITC
+245,Para (SC),Purulia,Nadiar Chand Bouri,Bharatiya Janata Party,113488,0,113488,1,BJP
+245,Para (SC),Purulia,Manik Bauri,All India Trinamool Congress,0,0,113488,2,AITC
+246,Raghunathpur (SC),Purulia,Mamoni Bauri,Bharatiya Janata Party,127628,0,127628,1,BJP
+246,Raghunathpur (SC),Purulia,Hazari Bauri,All India Trinamool Congress,0,0,127628,2,AITC
+247,Saltora (SC),Bankura,Chandana Bauri,Bharatiya Janata Party,115180,0,198225,1,BJP
+247,Saltora (SC),Bankura,Uttam Bauri,All India Trinamool Congress,83045,0,198225,2,AITC
+248,Chhatna,Bankura,Satyanarayan Mukhopadhyay,Bharatiya Janata Party,125972,0,125972,1,BJP
+248,Chhatna,Bankura,Swapan Kumar Mandal,All India Trinamool Congress,0,0,125972,2,AITC
+249,Ranibandh (ST),Bankura,Kshudiram Tudu,Bharatiya Janata Party,131145,0,236809,1,BJP
+249,Ranibandh (ST),Bankura,Tanushree Hansda,All India Trinamool Congress,78876,0,236809,2,AITC
+249,Ranibandh (ST),Bankura,Others (3rd place onwards),Others,26788,0,236809,3,OTHER
+250,Raipur (ST),Bankura,Kshetramohan Hansda,Bharatiya Janata Party,111443,0,111443,1,BJP
+250,Raipur (ST),Bankura,Thakur Moni Soren,All India Trinamool Congress,0,0,111443,2,AITC
+251,Taldangra,Bankura,Souvik Patra,Bharatiya Janata Party,124537,0,124537,1,BJP
+251,Taldangra,Bankura,Falguni Singhababu,All India Trinamool Congress,0,0,124537,2,AITC
+252,Bankura,Bankura,Niladri Sekhar Dana,Bharatiya Janata Party,136992,0,136992,1,BJP
+252,Bankura,Bankura,Anup Mondal,All India Trinamool Congress,0,0,136992,2,AITC
+253,Barjora,Bankura,Billeswar Sinha,Bharatiya Janata Party,125419,0,125419,1,BJP
+253,Barjora,Bankura,Gautam Mishra,All India Trinamool Congress,0,0,125419,2,AITC
+254,Onda,Bankura,Amarnath Shakha,Bharatiya Janata Party,128296,0,128296,1,BJP
+254,Onda,Bankura,Subrata Dutta,All India Trinamool Congress,0,0,128296,2,AITC
+255,Bishnupur,Bankura,Shukla Chatterjee,Bharatiya Janata Party,111082,0,111082,1,BJP
+255,Bishnupur,Bankura,Tanmay Ghosh,All India Trinamool Congress,0,0,111082,2,AITC
+256,Katulpur (SC),Bankura,Lakshmi Kanta Majumdar,Bharatiya Janata Party,126241,0,126241,1,BJP
+256,Katulpur (SC),Bankura,Harakali Protiher,All India Trinamool Congress,0,0,126241,2,AITC
+257,Indas (SC),Bankura,Nirmal Kumar Dhara,Bharatiya Janata Party,108733,0,108733,1,BJP
+257,Indas (SC),Bankura,Shyamali Roy Bagdi,All India Trinamool Congress,0,0,108733,2,AITC
+258,Sonamukhi (SC),Bankura,Dibakar Gharami,Bharatiya Janata Party,115549,0,115549,1,BJP
+258,Sonamukhi (SC),Bankura,Kallol Saha,All India Trinamool Congress,0,0,115549,2,AITC
+259,Khandaghosh (SC),Purba Bardhaman,Nabin Chandra Bag,All India Trinamool Congress,104183,0,223233,1,AITC
+259,Khandaghosh (SC),Purba Bardhaman,Goutam Dhara,Bharatiya Janata Party,95899,0,223233,2,BJP
+259,Khandaghosh (SC),Purba Bardhaman,Others (3rd place onwards),Others,23151,0,223233,3,OTHER
+260,Bardhaman Dakshin,Purba Bardhaman,Moumita Biswas Misra,Bharatiya Janata Party,107754,0,107754,1,BJP
+260,Bardhaman Dakshin,Purba Bardhaman,Khokan Das,All India Trinamool Congress,0,0,107754,2,AITC
+261,Raina (SC),Purba Bardhaman,Subhash Patra,Bharatiya Janata Party,103487,0,206140,1,BJP
+261,Raina (SC),Purba Bardhaman,Mandira Dalui,All India Trinamool Congress,102653,0,206140,2,AITC
+262,Jamalpur (SC),Purba Bardhaman,Arun Halder,Bharatiya Janata Party,99936,0,214778,1,BJP
+262,Jamalpur (SC),Purba Bardhaman,Bhootnath Mallick,All India Trinamool Congress,88758,0,214778,2,AITC
+262,Jamalpur (SC),Purba Bardhaman,Others (3rd place onwards),Others,26084,0,214778,3,OTHER
+263,Monteswar,Purba Bardhaman,Saikat Panja,Bharatiya Janata Party,96559,0,204185,1,BJP
+263,Monteswar,Purba Bardhaman,Siddiqullah Chowdhury,All India Trinamool Congress,81761,0,204185,2,AITC
+263,Monteswar,Purba Bardhaman,Others (3rd place onwards),Others,25865,0,204185,3,OTHER
+264,Kalna (SC),Purba Bardhaman,Siddhartha Majumdar,Bharatiya Janata Party,110790,0,110790,1,BJP
+264,Kalna (SC),Purba Bardhaman,Deboprasad Bag,All India Trinamool Congress,0,0,110790,2,AITC
+265,Memari,Purba Bardhaman,Manab Guha,Bharatiya Janata Party,106428,0,106428,1,BJP
+265,Memari,Purba Bardhaman,Rasbihari Halder,All India Trinamool Congress,0,0,106428,2,AITC
+266,Bardhaman Uttar (SC),Purba Bardhaman,Nisith Kumar Malik,All India Trinamool Congress,112688,0,112688,1,AITC
+266,Bardhaman Uttar (SC),Purba Bardhaman,Sanjay Das,Bharatiya Janata Party,0,0,112688,2,BJP
+267,Bhatar,Purba Bardhaman,Soumen Karfa,Bharatiya Janata Party,98820,0,214686,1,BJP
+267,Bhatar,Purba Bardhaman,Shantanu Koner,All India Trinamool Congress,92292,0,214686,2,AITC
+267,Bhatar,Purba Bardhaman,Others (3rd place onwards),Others,23574,0,214686,3,OTHER
+268,Purbasthali Dakshin,Purba Bardhaman,Pran Krishna Tapadar,Bharatiya Janata Party,111004,0,111004,1,BJP
+268,Purbasthali Dakshin,Purba Bardhaman,Swapan Debnath,All India Trinamool Congress,0,0,111004,2,AITC
+269,Purbasthali Uttar,Purba Bardhaman,Gopal Chattopadhyay,Bharatiya Janata Party,111379,0,111379,1,BJP
+269,Purbasthali Uttar,Purba Bardhaman,Vasundhara Goswami,All India Trinamool Congress,0,0,111379,2,AITC
+270,Katwa,Purba Bardhaman,Krishna Ghosh,Bharatiya Janata Party,122020,0,122020,1,BJP
+270,Katwa,Purba Bardhaman,Rabindranath Chatterjee,All India Trinamool Congress,0,0,122020,2,AITC
+271,Ketugram,Purba Bardhaman,Anadi Ghosh,Bharatiya Janata Party,111104,0,111104,1,BJP
+271,Ketugram,Purba Bardhaman,Sekh Sahonawez,All India Trinamool Congress,0,0,111104,2,AITC
+272,Mangalkot,Purba Bardhaman,Shishir Ghosh,Bharatiya Janata Party,104020,0,104020,1,BJP
+272,Mangalkot,Purba Bardhaman,Apurba Chowdhury,All India Trinamool Congress,0,0,104020,2,AITC
+273,Ausgram (SC),Purba Bardhaman,Kalita Maji,Bharatiya Janata Party,107692,0,107692,1,BJP
+273,Ausgram (SC),Purba Bardhaman,Shyama Prasanna Lohar,All India Trinamool Congress,0,0,107692,2,AITC
+274,Galsi (SC),Purba Bardhaman,Raju Patra,Bharatiya Janata Party,110640,0,110640,1,BJP
+274,Galsi (SC),Purba Bardhaman,Alok Kumar Majhi,All India Trinamool Congress,0,0,110640,2,AITC
+275,Pandabeswar,Paschim Bardhaman,Jitendra Tiwari,Bharatiya Janata Party,80501,0,174698,1,BJP
+275,Pandabeswar,Paschim Bardhaman,Narendranath Chakraborty,All India Trinamool Congress,79103,0,174698,2,AITC
+275,Pandabeswar,Paschim Bardhaman,Others (3rd place onwards),Others,15094,0,174698,3,OTHER
+276,Durgapur Purba,Paschim Bardhaman,Chandra Sekhar Banerjee,Bharatiya Janata Party,108888,0,214812,1,BJP
+276,Durgapur Purba,Paschim Bardhaman,Pradip Mazumdar,All India Trinamool Congress,77954,0,214812,2,AITC
+276,Durgapur Purba,Paschim Bardhaman,Others (3rd place onwards),Others,27970,0,214812,3,OTHER
+277,Durgapur Paschim,Paschim Bardhaman,Lakshman Chandra Ghorui,Bharatiya Janata Party,114729,0,216756,1,BJP
+277,Durgapur Paschim,Paschim Bardhaman,Kabi Dutta,All India Trinamool Congress,77131,0,216756,2,AITC
+277,Durgapur Paschim,Paschim Bardhaman,Others (3rd place onwards),Others,24896,0,216756,3,OTHER
+278,Raniganj,Paschim Bardhaman,Partho Ghosh,Bharatiya Janata Party,97416,0,196482,1,BJP
+278,Raniganj,Paschim Bardhaman,Kalobaran Mondal,All India Trinamool Congress,79630,0,196482,2,AITC
+278,Raniganj,Paschim Bardhaman,Others (3rd place onwards),Others,19436,0,196482,3,OTHER
+279,Jamuria,Paschim Bardhaman,Bijan Mukherjee,Bharatiya Janata Party,90150,0,181608,1,BJP
+279,Jamuria,Paschim Bardhaman,Hareram Singh,All India Trinamool Congress,67636,0,181608,2,AITC
+279,Jamuria,Paschim Bardhaman,Others (3rd place onwards),Others,23822,0,181608,3,OTHER
+280,Asansol Dakshin,Paschim Bardhaman,Agnimitra Paul,Bharatiya Janata Party,119582,0,215774,1,BJP
+280,Asansol Dakshin,Paschim Bardhaman,Tapas Banerjee,All India Trinamool Congress,78743,0,215774,2,AITC
+280,Asansol Dakshin,Paschim Bardhaman,Others (3rd place onwards),Others,17449,0,215774,3,OTHER
+281,Asansol Uttar,Paschim Bardhaman,Krishnendu Mukherjee,Bharatiya Janata Party,104516,0,210590,1,BJP
+281,Asansol Uttar,Paschim Bardhaman,Moloy Ghatak,All India Trinamool Congress,92901,0,210590,2,AITC
+281,Asansol Uttar,Paschim Bardhaman,Others (3rd place onwards),Others,13173,0,210590,3,OTHER
+282,Kulti,Paschim Bardhaman,Ajay Kumar Poddar,Bharatiya Janata Party,103570,0,190246,1,BJP
+282,Kulti,Paschim Bardhaman,Abhijit Ghatak,All India Trinamool Congress,77072,0,190246,2,AITC
+282,Kulti,Paschim Bardhaman,Others (3rd place onwards),Others,9604,0,190246,3,OTHER
+283,Barabani,Paschim Bardhaman,Arijit Roy,Bharatiya Janata Party,91777,0,185258,1,BJP
+283,Barabani,Paschim Bardhaman,Bidhan Upadhyay,All India Trinamool Congress,80055,0,185258,2,AITC
+283,Barabani,Paschim Bardhaman,Others (3rd place onwards),Others,13426,0,185258,3,OTHER
+284,Dubrajpur (SC),Birbhum,Anup Kumar Saha,Bharatiya Janata Party,117437,0,220208,1,BJP
+284,Dubrajpur (SC),Birbhum,Chandra Naresh Bauri,All India Trinamool Congress,89790,0,220208,2,AITC
+284,Dubrajpur (SC),Birbhum,Others (3rd place onwards),Others,12981,0,220208,3,OTHER
+285,Suri,Birbhum,Jagannath Chattopadhyay,Bharatiya Janata Party,124243,0,238516,1,BJP
+285,Suri,Birbhum,Ujjal Chatterjee,All India Trinamool Congress,95557,0,238516,2,AITC
+285,Suri,Birbhum,Others (3rd place onwards),Others,18716,0,238516,3,OTHER
+286,Bolpur,Birbhum,Chandranath Sinha,All India Trinamool Congress,114915,0,246334,1,AITC
+286,Bolpur,Birbhum,Dilip Ghosh,Bharatiya Janata Party,101727,0,246334,2,BJP
+286,Bolpur,Birbhum,Others (3rd place onwards),Others,29692,0,246334,3,OTHER
+287,Nanoor (SC),Birbhum,Bidhan Chandra Majhi,All India Trinamool Congress,119910,0,253135,1,AITC
+287,Nanoor (SC),Birbhum,Khokan Das,Bharatiya Janata Party,111788,0,253135,2,BJP
+287,Nanoor (SC),Birbhum,Others (3rd place onwards),Others,21437,0,253135,3,OTHER
+288,Labpur,Birbhum,Debasis Ojha,Bharatiya Janata Party,106402,0,223018,1,BJP
+288,Labpur,Birbhum,Abhijit Sinha,All India Trinamool Congress,102852,0,223018,2,AITC
+288,Labpur,Birbhum,Others (3rd place onwards),Others,13764,0,223018,3,OTHER
+289,Sainthia (SC),Birbhum,Krishna Kant Saha,Bharatiya Janata Party,115054,0,241153,1,BJP
+289,Sainthia (SC),Birbhum,Nilabati Saha,All India Trinamool Congress,104748,0,241153,2,AITC
+289,Sainthia (SC),Birbhum,Others (3rd place onwards),Others,21351,0,241153,3,OTHER
+290,Mayureswar,Birbhum,Dudh Kumar Mondal,Bharatiya Janata Party,107056,0,213472,1,BJP
+290,Mayureswar,Birbhum,Abhijit Roy,All India Trinamool Congress,86054,0,213472,2,AITC
+290,Mayureswar,Birbhum,Others (3rd place onwards),Others,20362,0,213472,3,OTHER
+291,Rampurhat,Birbhum,Dhruba Saha,Bharatiya Janata Party,111920,0,233702,1,BJP
+291,Rampurhat,Birbhum,Asish Banerjee,All India Trinamool Congress,87687,0,233702,2,AITC
+291,Rampurhat,Birbhum,Others (3rd place onwards),Others,34095,0,233702,3,OTHER
+292,Hansan,Birbhum,Fayezul Haque,All India Trinamool Congress,103223,0,226565,1,AITC
+292,Hansan,Birbhum,Nikhil Banerjee,Bharatiya Janata Party,74925,0,226565,2,BJP
+292,Hansan,Birbhum,Others (3rd place onwards),Others,48417,0,226565,3,OTHER
+293,Nalhati,Birbhum,Rajendra Prasad Singh,All India Trinamool Congress,87744,0,222531,1,AITC
+293,Nalhati,Birbhum,Anil Kumar Singh,Bharatiya Janata Party,74298,0,222531,2,BJP
+293,Nalhati,Birbhum,Others (3rd place onwards),Others,60489,0,222531,3,OTHER
+294,Murarai,Birbhum,Mosarraf Hossain,All India Trinamool Congress,96902,0,242923,1,AITC
+294,Murarai,Birbhum,Sanjibur Rahaman,Indian National Congress,59197,0,242923,2,INC
+294,Murarai,Birbhum,Others (3rd place onwards),Others,86824,0,242923,3,OTHER

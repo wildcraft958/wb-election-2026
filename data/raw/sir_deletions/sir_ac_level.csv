@@ -1,0 +1,295 @@
+district,ac_no,ac_name,polling_stations,electors_male,electors_female,electors_third,electors_post_sir,source_pdf
+Coochbehar,1,Mekliganj,239,119553,112317,3,231873,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,2,Mathabhanga,276,134478,123989,1,258468,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,3,COOCHBEHAR UTTAR,307,146356,135240,1,281597,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,4,Cooch Behar Dakshin,258,119979,112721,4,232704,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,5,Sitalkuchi,310,157007,141699,3,298709,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,6,Sitai,300,152548,138873,0,291421,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,7,Dinhata,318,150678,141700,0,292378,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,8,Natabari,274,127611,121230,9,248850,AC_wise_Draft_Elector_SIR_2026.pdf
+Coochbehar,9,Tufanganj,255,123940,117478,1,241419,AC_wise_Draft_Elector_SIR_2026.pdf
+Alipurduar,10,Kumargram,302,138874,130343,2,269219,AC_wise_Draft_Elector_SIR_2026.pdf
+Alipurduar,11,Kalchini,275,115772,118486,2,234260,AC_wise_Draft_Elector_SIR_2026.pdf
+Alipurduar,12,Alipurduars,278,127036,122803,7,249846,AC_wise_Draft_Elector_SIR_2026.pdf
+Alipurduar,13,Falakata,269,129018,121940,5,250963,AC_wise_Draft_Elector_SIR_2026.pdf
+Alipurduar,14,Madarihat,226,98918,100990,4,199912,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,15,Dhupguri,263,134272,126572,9,260853,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,16,Maynaguri,276,137872,128457,0,266329,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,17,Jalpaiguri,283,128990,126622,4,255616,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,18,Rajganj,261,124511,117048,1,241560,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,19,Dabgram-Fulbari,314,144803,142221,6,287030,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,20,Mal,271,122869,122336,0,245205,AC_wise_Draft_Elector_SIR_2026.pdf
+Jalpaiguri,21,Nagrakata,260,109823,114497,2,224322,AC_wise_Draft_Elector_SIR_2026.pdf
+Kalimpong,22,Kalimpong,293,101506,102025,0,203531,AC_wise_Draft_Elector_SIR_2026.pdf
+Darjeeling,23,Darjeeling,335,108630,110710,2,219342,AC_wise_Draft_Elector_SIR_2026.pdf
+Darjeeling,24,Kurseong,296,109182,113525,3,222710,AC_wise_Draft_Elector_SIR_2026.pdf
+Darjeeling,25,Matigara-Naxalbari,328,141961,143209,4,285174,AC_wise_Draft_Elector_SIR_2026.pdf
+Darjeeling,26,Siliguri,245,103916,104709,18,208643,AC_wise_Draft_Elector_SIR_2026.pdf
+Darjeeling,27,Phansidewa,261,119291,115480,3,234774,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,28,Chopra,261,133295,114756,5,248056,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,29,Islampur,238,115701,101947,9,217657,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,30,Goalpokhar,236,122516,108331,5,230852,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,31,Chakulia,239,121812,107130,3,228945,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,32,Karandighi,276,137883,122073,6,259962,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,33,Hemtabad,266,140636,124521,5,265162,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,34,Kaliaganj,282,145949,133403,13,279365,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,35,Raiganj,213,96583,92827,17,189427,AC_wise_Draft_Elector_SIR_2026.pdf
+Uttar Dinajpur,36,Itahar,238,119629,110271,7,229907,AC_wise_Draft_Elector_SIR_2026.pdf
+Dakshin Dinajpur,37,Kushmandi,229,115687,104539,4,220230,AC_wise_Draft_Elector_SIR_2026.pdf
+Dakshin Dinajpur,38,Kumarganj,211,104707,97537,4,202248,AC_wise_Draft_Elector_SIR_2026.pdf
+Dakshin Dinajpur,39,Balurghat,200,87787,86259,14,174060,AC_wise_Draft_Elector_SIR_2026.pdf
+Dakshin Dinajpur,40,Tapan,234,108550,103262,3,211815,AC_wise_Draft_Elector_SIR_2026.pdf
+Dakshin Dinajpur,41,Gangarampur,239,111773,104630,11,216414,AC_wise_Draft_Elector_SIR_2026.pdf
+Dakshin Dinajpur,42,Harirampur,230,115783,110003,11,225797,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,43,Habibpur,252,123458,119489,5,242952,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,44,Gazole,273,135506,130716,4,266226,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,45,Chanchal,248,127066,118463,5,245534,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,46,Harischandrapur,260,134611,121312,3,255926,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,47,Malatipur,245,122275,114253,14,236542,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,48,Ratua,296,146394,131824,9,278227,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,49,Manikchak,261,133861,121108,2,254971,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,50,Maldaha,248,122979,119904,5,242888,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,51,Englishbazar,292,132381,132781,9,265171,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,52,Mothabari,205,104061,98534,9,202604,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,53,Sujapur,264,131156,125113,7,256276,AC_wise_Draft_Elector_SIR_2026.pdf
+Malda,54,Baisnabnagar,262,130159,120174,10,250343,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,55,Farakka,236,114053,108803,5,222861,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,56,Samserganj,247,118427,117610,3,236040,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,57,Suti,285,136567,130143,2,266712,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,58,Jangipur,275,131763,124497,4,256264,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,59,RaghunathGanj,269,130216,120646,0,250862,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,60,Sagardighi,250,122440,113991,4,236435,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,61,Lalgola,256,124323,115464,3,239790,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,62,Bhagabangola,283,141077,130837,1,271915,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,63,Raninagar,270,134724,126391,6,261121,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,64,Murshidabad,282,135880,131344,1,267225,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,65,Nabagram,272,130794,124895,4,255693,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,66,Khargram,244,121423,112810,3,234236,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,67,Burwan,233,112180,103713,5,215898,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,68,Kandi,255,123356,116566,3,239925,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,69,Bharatpur,262,124847,114606,4,239457,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,70,Rejinagar,282,134986,124012,6,259004,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,71,Beldanga,281,130736,121267,4,252007,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,72,Baharampur,298,122403,125774,11,248188,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,73,Hariharpara,276,128669,121862,8,250539,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,74,Naoda,269,127714,118837,2,246553,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,75,Domkal,286,138540,130600,3,269143,AC_wise_Draft_Elector_SIR_2026.pdf
+Murshidabad,76,Jalangi,284,137448,127930,2,265380,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,77,Karimpur,262,131295,123722,3,255020,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,78,Tehatta,274,132196,122517,4,254717,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,79,Palashipara,256,127813,115639,4,243456,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,80,Kaliganj,309,126852,116024,3,242879,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,81,Nakashipara,262,127824,115392,4,243220,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,82,Chapra,285,130634,116744,0,247378,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,83,Krishnanagar Uttar,273,116752,113990,5,230747,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,84,Nabadwip,276,121141,115220,3,236364,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,85,Krishnanagar Dakshin,238,115910,106566,1,222477,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,86,Santipur,265,127560,118022,9,245591,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,87,Ranaghat Uttar Paschim,290,128216,123481,13,251710,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,88,Krishnaganj,297,140291,128638,3,268932,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,89,Ranaghat Uttar Purba,282,136162,122508,12,258682,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,90,Ranaghat Dakshin,308,142414,134286,2,276702,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,91,Chakdaha,269,122563,116880,3,239446,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,92,Kalyani,282,125988,122310,8,248306,AC_wise_Draft_Elector_SIR_2026.pdf
+Nadia,93,Haringhata,258,122293,114290,5,236588,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,94,Bagda,300,137251,125883,8,263142,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,95,Bangaon Uttar,276,124052,117260,25,241337,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,96,Bangaon Dakshin,270,126141,118665,8,244814,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,97,Gaighata,274,127357,121290,5,248652,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,98,Swarupnagar,271,123891,116566,2,240459,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,99,Baduria,273,125622,118716,4,244342,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,100,Habra,261,119890,112047,8,231945,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,101,Ashoknagar,282,125072,120380,8,245460,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,102,Amdanga,269,125410,116640,5,242055,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,103,Bijpur,205,82695,81722,4,164421,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,104,Naihati,210,90005,90418,7,180430,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,105,Bhatpara,163,64672,58967,4,123643,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,106,Jagatdal,238,107138,103656,12,210806,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,107,Noapara,279,113562,113762,4,227328,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,108,Barrackpur,231,87879,86833,1,174713,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,109,Khardaha,241,109912,110021,9,219942,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,110,Dum Dum Uttar,285,121850,125818,4,247672,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,111,Panihati,253,97756,100695,4,198455,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,112,Kamarhati,217,82916,84285,6,167207,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,113,Baranagar,252,91701,97068,4,188773,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,114,Dum Dum,276,108091,114452,7,222550,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,115,Rajarhat New Town,316,145803,140640,5,286448,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,116,Bidhannagar,281,98181,104181,8,202370,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,117,Rajarhat Gopalpur,268,109320,115818,8,225146,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,118,Madhyamgram,296,133408,130707,4,264119,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,119,Barasat,298,131873,132020,16,263909,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,120,Deganga,262,126544,116942,4,243490,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,121,Haroa,279,135270,122942,5,258217,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,122,Minakhan,249,125719,113889,4,239612,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,123,Sandeshkhali,252,122056,112207,5,234268,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,124,Basirhat Dakshin,290,136420,131558,5,267983,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,125,Basirhat Uttar,286,140305,130467,3,270775,AC_wise_Draft_Elector_SIR_2026.pdf
+North 24 Parganas,126,Hingalganj,255,115525,108536,4,224065,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,127,Gosaba,260,116703,107877,4,224584,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,128,Basanti,276,131341,121229,2,252572,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,129,Kultali,279,138478,124760,18,263256,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,130,Patharpratima,288,138227,125249,2,263478,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,131,Kakdwip,271,131074,119529,4,250607,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,132,Sagar,287,145384,131855,1,277240,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,133,Kulpi,247,113712,106849,5,220566,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,134,Raidighi,297,141918,130893,5,272816,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,135,Mandirbazar,265,117989,109161,4,227154,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,136,Joynagar,259,119852,112080,7,231939,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,137,Baruipur Purba,286,129960,122055,11,252026,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,138,Canning Paschim,270,129275,120703,14,249992,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,139,Canning Purba,273,134175,123617,25,257817,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,140,Baruipur Paschim,279,119496,119481,22,238999,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,141,Magrahat Purba,265,123742,114064,2,237808,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,142,Magrahat Paschim,246,118538,108234,6,226778,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,143,Diamond Harbour,283,129330,123681,4,253015,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,144,Falta,261,119866,113769,9,233644,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,145,Satgachhia,309,133624,127688,8,261320,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,146,Bishnupur,304,139105,133596,19,272720,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,147,Sonarpur Dakshin,300,132281,135612,18,267911,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,148,Bhangar,286,141431,129516,16,270963,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,149,Kasba,317,131343,133653,7,265003,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,150,Jadavpur,347,122304,133826,6,256136,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,151,Sonarpur Uttar,323,141740,143586,21,285347,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,152,Tollyganj,310,110002,118438,8,228448,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,153,Behala Purba,316,125521,133082,6,258609,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,154,Behala Paschim,350,127891,137273,4,265168,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,155,Maheshtala,292,125036,122692,13,247741,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,156,Budge Budge,278,120828,117558,6,238392,AC_wise_Draft_Elector_SIR_2026.pdf
+South 24 Parganas,157,Metiaburuz,235,119845,104379,3,224227,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata South,158,Kolkata Port,266,95472,84258,5,179735,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata South,159,Bhabanipur,267,81846,79674,5,161525,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata South,160,Rashbehari,268,76961,83053,7,160021,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata South,161,Ballygunge,291,96761,93258,6,190025,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,162,Chowrangee,222,72340,63390,6,135736,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,163,Entally,260,97121,92743,9,189873,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,164,Beleghata,312,99546,95907,6,195459,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,165,Jorasanko,250,66822,58118,0,124940,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,166,Shyampukur,221,67120,66386,7,133513,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,167,Maniktola,277,83393,83643,8,167044,AC_wise_Draft_Elector_SIR_2026.pdf
+Kolkata North,168,Kashipur-Belgachhia,290,86314,83067,3,169384,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,169,Bally,196,73441,69545,5,142991,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,170,Howrah Uttar,234,85560,78164,8,163732,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,171,Howrah Madhya,313,112811,109879,5,222695,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,172,Shibpur,240,100014,102146,4,202164,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,173,Howrah Dakshin,317,126462,124027,2,250491,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,174,Sankrail,303,130500,124185,8,254693,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,175,Panchla,292,131821,121962,3,253786,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,176,Uluberia Purba,248,111775,107687,8,219470,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,177,Uluberia Uttar,243,112956,104218,3,217177,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,178,Uluberia Dakshin,263,122578,114975,13,237566,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,179,Shyampur,303,132564,127037,4,259605,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,180,Bagnan,253,117592,112588,4,230184,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,181,Amta,292,130884,121845,5,252734,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,182,Udaynarayanpur,261,117044,111747,0,228791,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,183,Jagatballavpur,319,141002,134464,9,275475,AC_wise_Draft_Elector_SIR_2026.pdf
+Howrah,184,Domjur,316,142753,139256,8,282017,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,185,Uttarpara,290,114935,118326,5,233266,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,186,Sreerampur,271,108247,106391,4,214642,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,187,Champdani,291,113329,113676,10,227015,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,188,Singur,277,121536,120494,6,242036,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,189,Chandannagar,263,102265,105659,8,207932,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,190,Chunchura,361,142550,146878,11,289439,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,191,Balagarh,288,126696,122851,6,249553,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,192,Pandua,291,130960,130267,12,261239,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,193,Saptagram,256,110117,107730,5,217852,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,194,Chanditala,303,128816,125258,3,254077,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,195,Jangipara,284,129441,124256,4,253701,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,196,Haripal,301,132975,130206,3,263184,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,197,Dhanekhali,312,132353,132277,2,264632,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,198,Tarakeswar,270,117879,117308,5,235192,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,199,Pursurah,297,133383,128520,1,261904,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,200,Arambag,293,129603,125686,2,255291,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,201,Goghat,280,126886,121826,1,248713,AC_wise_Draft_Elector_SIR_2026.pdf
+Hooghly,202,Khanakul,309,142520,134033,4,276557,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,203,Tamluk,293,138842,133688,7,272537,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,204,Panskura Purba,257,122091,115097,6,237194,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,205,Panskura Paschim,308,143031,135805,3,278839,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,206,Moyna,277,136800,127165,3,263968,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,207,Nandakumar,274,135642,127962,3,263607,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,208,Mahishadal,269,129066,122965,2,252033,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,209,Haldia,272,129251,122375,12,251638,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,210,Nandigram,286,139477,128130,1,267608,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,211,Chandipur,258,132071,123054,0,255125,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,212,Patashpur,249,127431,118029,1,245461,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,213,Kanthi Uttar,290,136163,126627,0,262790,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,214,Bhagabanpur,280,135867,125675,2,261544,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,215,Khejuri,254,128185,117428,0,245613,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,216,Kanthi Dakshin,262,114648,110887,0,225535,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,217,Ramnagar,283,136776,130725,4,267505,AC_wise_Draft_Elector_SIR_2026.pdf
+Purbo Medinipur,218,Egra,308,149606,140808,1,290415,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,219,Dantan,271,122367,114136,0,236503,AC_wise_Draft_Elector_SIR_2026.pdf
+Jhargram,220,Nayagram,266,115226,109407,1,224634,AC_wise_Draft_Elector_SIR_2026.pdf
+Jhargram,221,Gopiballavpur,287,113934,111787,0,225721,AC_wise_Draft_Elector_SIR_2026.pdf
+Jhargram,222,Jhargram,263,115560,117117,3,232680,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,223,Keshiary,275,122639,116928,0,239567,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,224,Kharagpur Sadar,270,95558,100378,11,195947,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,225,Narayangarh,270,123679,118336,0,242015,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,226,Sabang,306,140766,131608,1,272375,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,227,Pingla,283,130495,125419,1,255915,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,228,Kharagpur,247,112836,111860,3,224699,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,229,Debra,265,116621,115235,5,231861,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,230,Daspur,331,151007,147201,0,298208,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,231,Ghatal,320,143212,136899,2,280113,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,232,Chandrakona,329,145344,138649,0,283993,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,233,Garbeta,266,120274,115444,1,235719,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,234,Salboni,314,140667,138470,2,279139,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,235,Keshpur,282,138813,128763,0,267576,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Medinipur,236,Medinipur,304,132670,136255,1,268926,AC_wise_Draft_Elector_SIR_2026.pdf
+Jhargram,237,Binpur,285,109227,109750,2,218979,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,238,Bandwan,343,144319,139804,0,284123,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,239,Balarampur,254,121394,112788,3,234185,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,240,Baghmundi,274,128767,120110,4,248881,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,241,Joypur,273,131209,121205,2,252416,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,242,Purulia,274,127576,122191,3,249770,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,243,Manbazar,290,127843,124359,1,252203,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,244,Kashipur,275,115799,112341,0,228140,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,245,Para,266,122389,112515,0,234904,AC_wise_Draft_Elector_SIR_2026.pdf
+Purulia,246,Raghunathpur,280,129241,124162,1,253404,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,247,Saltora,267,119486,112711,0,232197,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,248,Chhatna,274,123392,117062,0,240454,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,249,Ranibandh,291,127859,125282,0,253141,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,250,Raipur,258,112081,109972,0,222053,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,251,Taldangra,264,119838,114769,0,234607,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,252,Bankura,310,129703,129288,0,258991,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,253,Barjora,297,127804,122548,1,250353,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,254,Onda,289,133610,127115,0,260725,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,255,Bishnupur,240,110587,108172,0,218759,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,256,Katulpur,281,128325,123130,1,251456,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,257,Indus,259,124030,119489,0,243519,AC_wise_Draft_Elector_SIR_2026.pdf
+Bankura,258,Sonamukhi,259,119931,114823,0,234754,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,259,Khandaghosh,271,124013,119746,0,243759,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,260,Burdwan Dakshin,299,115454,120538,4,235996,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,261,Raina,287,130057,124714,3,254774,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,262,Jamalpur,258,117298,114284,5,231587,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,263,Monteswar,280,122880,117791,5,240676,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,264,Kalna,267,120004,115324,6,235334,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,265,Memari,285,123557,121866,8,245431,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,266,Burdwan Uttar,302,134739,134883,2,269624,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,267,Bhatar,264,123191,120472,0,243663,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,268,Purbasthali Dakshin,266,125283,118198,1,243482,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,269,Purbasthali Uttar,278,131005,120487,7,251499,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,270,Katwa,301,135638,130032,2,265672,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,271,Ketugram,297,135453,126289,1,261743,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,272,Mongalkote,283,129684,121912,1,251597,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,273,Ausgram,271,123140,119843,3,242986,AC_wise_Draft_Elector_SIR_2026.pdf
+Purba Bardhaman,274,Galsi,297,127998,124796,3,252797,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,275,Pandabeswar,239,99548,93711,1,193260,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,276,Durgapur Purba,291,119342,119682,1,239025,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,277,Durgapur Paschim,306,124665,120915,5,245585,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,278,Raniganj,286,114226,108524,4,222754,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,279,Jamuria,249,103764,96735,3,200502,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,280,Asansol Dakshin,302,126317,121100,5,247422,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,281,Asansol Uttar,307,124983,122042,3,247028,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,282,Kulti,270,114713,106916,5,221634,AC_wise_Draft_Elector_SIR_2026.pdf
+Paschim Bardhaman,283,Barabani,254,103299,100454,3,203756,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,284,Dubrajpur,275,122746,114575,1,237322,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,285,Suri,298,130148,127373,0,257521,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,286,Bolpur,296,135313,133379,8,268700,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,287,Nanoor,313,139314,133503,4,272821,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,288,Labhpur,255,120751,115132,2,235885,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,289,Sainthia,286,127225,123973,0,251198,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,290,Mayureswar,264,117082,112907,4,229993,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,291,Rampurhat,279,125888,127045,1,252934,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,292,Hansan,263,127655,122654,6,250315,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,293,Nalhati,258,123870,119489,8,243367,AC_wise_Draft_Elector_SIR_2026.pdf
+Birbhum,294,Murarai,289,136819,129548,1,266368,AC_wise_Draft_Elector_SIR_2026.pdf

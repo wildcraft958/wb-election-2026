@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bengal 2026 Election Analytics</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root{
+  --bg:#FAF7F2;
+  --panel:#FFFFFF;
+  --ink:#1B1B2A;
+  --ink-soft:#5A5A70;
+  --line:#E2DDD2;
+  --bjp:#D8743C;
+  --aitc:#3D8B5E;
+  --inc:#2F7AA5;
+  --cpm:#B23A47;
+  --isf:#7A5BAA;
+  --accent:#C9A24A;
+  --good:#3D8B5E;
+  --bad:#B23A47;
+  --shadow:0 1px 2px rgba(15,15,30,.04), 0 4px 18px rgba(15,15,30,.05);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+header{padding:32px 40px 18px 40px;border-bottom:1px solid var(--line);background:var(--bg)}
+header h1{font-size:22px;font-weight:700;margin:0;letter-spacing:-.01em}
+header p{margin:6px 0 0 0;color:var(--ink-soft);font-size:13.5px;max-width:780px}
+main{padding:24px 40px 60px 40px;max-width:1400px;margin:0 auto}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:24px}
+.kpi{background:var(--panel);padding:14px 16px;border:1px solid var(--line);border-radius:8px}
+.kpi .label{color:var(--ink-soft);font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.kpi .value{font-size:22px;font-weight:600;letter-spacing:-.01em;margin-top:4px}
+.kpi .sub{color:var(--ink-soft);font-size:11.5px;margin-top:2px}
+.tabs{display:flex;gap:2px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.tab{padding:10px 16px;cursor:pointer;border:none;background:transparent;color:var(--ink-soft);font:inherit;font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--ink);border-bottom-color:var(--ink)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;box-shadow:var(--shadow)}
+.panel h2{margin:0 0 4px 0;font-size:17px;font-weight:600}
+.panel .sub{color:var(--ink-soft);font-size:13px;margin-bottom:16px}
+.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:14px;padding:14px;background:#F5F1E8;border-radius:8px;border:1px solid var(--line)}
+.control{display:flex;flex-direction:column;gap:4px}
+.control label{font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.control select,.control input[type=text]{padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;font:inherit;color:var(--ink)}
+.control input[type=range]{width:200px;accent-color:var(--bjp)}
+.btn-group{display:flex;gap:0;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.btn-group button{padding:7px 14px;border:none;background:#fff;color:var(--ink-soft);cursor:pointer;font:inherit;font-weight:500;border-right:1px solid var(--line)}
+.btn-group button:last-child{border-right:none}
+.btn-group button:hover{background:#F0EBDF}
+.btn-group button.active{background:var(--ink);color:#fff}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.takeaway{margin-top:14px;padding:12px 16px;background:#F5F1E8;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;font-size:13.5px;color:var(--ink)}
+.takeaway b{font-weight:600}
+.row{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:18px}
+.row .panel{margin:0}
+.smallnote{color:var(--ink-soft);font-size:12px;margin-top:8px;font-style:italic}
+footer{padding:24px 40px;color:var(--ink-soft);font-size:12px;border-top:1px solid var(--line);background:var(--bg);text-align:center}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)} .row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>West Bengal 2026 Assembly Election &nbsp;&middot;&nbsp; Data Analytics Dashboard</h1>
+  <p>Eleven analyses across 293 constituencies and five election cycles. Filter, slice, and drill in. Numbers reported as found.</p>
+</header>
+<main>
+  <div class="kpis" id="kpiStrip"></div>
+  <div class="tabs" id="tabBar">
+    <button class="tab active" data-tab="map">Map</button>
+    <button class="tab" data-tab="swing">Swing</button>
+    <button class="tab" data-tab="sir">SIR impact</button>
+    <button class="tab" data-tab="predict">Predictors</button>
+    <button class="tab" data-tab="typology">Typology</button>
+    <button class="tab" data-tab="data">Constituency lookup</button>
+  </div>
+
+  <section class="tab-content active" id="tab-map">
+    <div class="panel">
+      <h2>Choropleth of West Bengal</h2>
+      <div class="sub">Pick a metric. Hover any constituency for full detail. Optionally filter to one district.</div>
+      <div class="controls">
+        <div class="control">
+          <label>Metric</label>
+          <div class="btn-group" id="mapMetric">
+            <button class="active" data-v="bjp_swing">BJP swing</button>
+            <button data-v="tmc_swing">TMC swing</button>
+            <button data-v="margin">Margin</button>
+            <button data-v="pct_deleted">SIR deletion %</button>
+            <button data-v="turnout_swing">Turnout swing</button>
+            <button data-v="muslim_pct">Muslim %</button>
+            <button data-v="winner_party">Winner party</button>
+          </div>
+        </div>
+        <div class="control">
+          <label>District filter</label>
+          <select id="mapDistrict"><option value="">All districts</option></select>
+        </div>
+      </div>
+      <div id="mapPlot" style="width:100%;height:620px"></div>
+      <div class="takeaway" id="mapTakeaway"></div>
+    </div>
+  </section>
+
+  <section class="tab-content" id="tab-swing">
+    <div class="panel">
+      <h2>BJP gain vs TMC loss</h2>
+      <div class="sub">Each dot is one constituency. Move the slider to highlight ACs where the BJP swing exceeded a threshold.</div>
+      <div class="controls">
+        <div class="control">
+          <label>Highlight BJP swing &gt; <span id="swingThreshLabel">15</span> pp</label>
+          <input type="range" id="swingThresh" min="0" max="50" value="15" step="1">
+        </div>
+        <div class="control">
+          <label>Color by</label>
+          <div class="btn-group" id="swingColor">
+            <button class="active" data-v="winner_party">Winner</button>
+            <button data-v="reservation">Reservation</button>
+            <button data-v="cluster_name">Archetype</button>
+          </div>
+        </div>
+      </div>
+      <div id="swingPlot" style="width:100%;height:560px"></div>
+      <div class="takeaway" id="swingTakeaway"></div>
+    </div>
+  </section>
+
+  <section class="tab-content" id="tab-sir">
+    <div class="panel">
+      <h2>SIR deletions vs BJP winning margin</h2>
+      <div class="sub">For BJP-won seats only. Drag the threshold to redefine "critical" seats. UA-deletion estimates use polling-station-allocated state totals.</div>
+      <div class="controls">
+        <div class="control">
+          <label>Critical when UA &gt; margin &times; <span id="sirRatioLabel">1.0</span></label>
+          <input type="range" id="sirRatio" min="0.5" max="3" step="0.1" value="1.0">
+        </div>
+      </div>
+      <div id="sirPlot" style="width:100%;height:560px"></div>
+      <div class="takeaway" id="sirTakeaway"></div>
+    </div>
+  </section>
+
+  <section class="tab-content" id="tab-predict">
+    <div class="panel">
+      <h2>What predicted a BJP win?</h2>
+      <div class="sub">Random Forest classifier on twelve features. CV accuracy 87.7% on real 2026 outcomes.</div>
+      <div id="rfPlot" style="width:100%;height:480px"></div>
+      <div class="takeaway" id="rfTakeaway"></div>
+    </div>
+    <div class="row">
+      <div class="panel">
+        <h2>State vote share over five cycles</h2>
+        <div class="sub">Twenty years of Bengal politics. Left+INC line ends at 2016 because Wikipedia tables only show top two from 2021 onward.</div>
+        <div id="panelPlot" style="width:100%;height:380px"></div>
+      </div>
+      <div class="panel">
+        <h2>OLS turnout regression</h2>
+        <div class="sub">Per-AC turnout swing vs TMC vote share swing. R&sup2; = 0.337, p = 8.2e-28.</div>
+        <div id="olsPlot" style="width:100%;height:380px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tab-content" id="tab-typology">
+    <div class="panel">
+      <h2>K-Means voting archetypes (k = 5)</h2>
+      <div class="sub">Each AC standardized on swing + demographic + SIR features, projected into 2D PCA space.</div>
+      <div class="controls">
+        <div class="control">
+          <label>Show clusters</label>
+          <div class="btn-group" id="clusterToggle"></div>
+        </div>
+      </div>
+      <div id="typologyPlot" style="width:100%;height:560px"></div>
+      <div class="takeaway" id="typologyTakeaway"></div>
+    </div>
+  </section>
+
+  <section class="tab-content" id="tab-data">
+    <div class="panel">
+      <h2>Constituency lookup</h2>
+      <div class="sub">Search by AC name or number. Click a row to see the full record.</div>
+      <div class="controls">
+        <div class="control">
+          <label>Search</label>
+          <input type="text" id="searchBox" placeholder="e.g. Bhabanipur, Nandigram, 210" style="width:260px">
+        </div>
+        <div class="control">
+          <label>Winner</label>
+          <select id="filterWinner">
+            <option value="">Any</option>
+            <option>BJP</option><option>AITC</option><option>INC</option>
+            <option>CPM</option><option>ISF</option><option>AJUP</option>
+          </select>
+        </div>
+      </div>
+      <div id="lookupTable"></div>
+      <div id="acDetail" style="margin-top:18px"></div>
+    </div>
+  </section>
+</main>
+<footer>
+  Data: Wikipedia AC tables (2006&ndash;2026), CEO West Bengal SIR PDF, Datameet shapefiles, 2011 District Census Handbook.
+  Code: <code>./scripts/</code> + <code>./notebooks/</code> in the project repository.
+  All figures reported as found.
+</footer>
+
+<script src="data.js"></script>
+<script src="findings.js"></script>
+<script>
+const palette = {
+  bjp:'#D8743C', aitc:'#3D8B5E', inc:'#2F7AA5', cpm:'#B23A47', isf:'#7A5BAA',
+  ajup:'#C9A24A', other:'#9A9AAB',
+  jangalmahal:'#B23A47', minority:'#3D8B5E', sir:'#D8743C', urban:'#2F7AA5', mixed:'#9A9AAB',
+};
+const partyColor = p => ({BJP:palette.bjp, AITC:palette.aitc, INC:palette.inc, CPM:palette.cpm,
+                          ISF:palette.isf, AJUP:palette.ajup})[p] || palette.other;
+const archetypeColor = name => {
+  if(!name) return palette.other;
+  const k = name.toLowerCase();
+  if(k.includes('jangal')) return palette.jangalmahal;
+  if(k.includes('minor')) return palette.minority;
+  if(k.includes('sir')) return palette.sir;
+  if(k.includes('urban')) return palette.urban;
+  return palette.mixed;
+};
+const fmt = (n,d=2) => n===null||n===undefined||n===''||Number.isNaN(+n) ? '-' : (+n).toLocaleString(undefined,{maximumFractionDigits:d});
+const sgn = n => (n>=0?'+':'')+fmt(n,2);
+
+// ---- KPIs ----
+function buildKpis(){
+  const sb = FINDINGS.state_bjp_swing_pp, st = FINDINGS.state_tmc_swing_pp;
+  const kpis = [
+    {label:'BJP seats', value:'207', sub:'+130 vs 2021'},
+    {label:'AITC seats', value:'80', sub:'-135 vs 2021'},
+    {label:'BJP vote-share swing', value:sgn(sb)+' pp', sub:'state, vote-weighted'},
+    {label:"Moran's I (BJP swing)", value:fmt(FINDINGS.morans_i,3), sub:'p = '+fmt(FINDINGS.morans_p,3)},
+    {label:'RF CV accuracy', value:(FINDINGS.rf_cv_accuracy_mean*100).toFixed(1)+'%', sub:'5-fold, n=293'},
+    {label:'Triple switchers', value:FINDINGS.triple_switchers_count, sub:'Left 2006 → TMC 2016 → BJP 2026'},
+  ];
+  document.getElementById('kpiStrip').innerHTML = kpis.map(k =>
+    `<div class="kpi"><div class="label">${k.label}</div><div class="value">${k.value}</div><div class="sub">${k.sub}</div></div>`
+  ).join('');
+}
+
+// ---- Tabs ----
+document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(x => x.classList.remove('active'));
+  t.classList.add('active');
+  const target = document.getElementById('tab-'+t.dataset.tab);
+  target.classList.add('active');
+  if(t.dataset.tab==='map' && !mapInited){ initMap(); }
+  if(t.dataset.tab==='swing' && !swingInited){ drawSwing(); }
+  if(t.dataset.tab==='sir' && !sirInited){ drawSir(); }
+  if(t.dataset.tab==='predict' && !predInited){ drawPredict(); }
+  if(t.dataset.tab==='typology' && !typoInited){ drawTypo(); }
+  if(t.dataset.tab==='data' && !dataInited){ initLookup(); }
+}));
+
+// ---- Map ----
+let mapInited=false, geojson=null, currentMetric='bjp_swing', currentDistrict='';
+async function initMap(){
+  mapInited = true;
+  const districts = [...new Set(ACS.map(a=>a.district).filter(Boolean))].sort();
+  const sel = document.getElementById('mapDistrict');
+  districts.forEach(d => { const o=document.createElement('option'); o.value=d; o.textContent=d; sel.appendChild(o); });
+
+  geojson = await fetch('wb_acs.geojson').then(r=>r.json());
+  document.querySelectorAll('#mapMetric button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#mapMetric button').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    currentMetric = b.dataset.v;
+    drawMap();
+  }));
+  sel.addEventListener('change', () => { currentDistrict = sel.value; drawMap(); });
+  drawMap();
+}
+function drawMap(){
+  const acsByNo = Object.fromEntries(ACS.map(a=>[a.ac_no, a]));
+  let locations = ACS.map(a=>a.ac_no);
+  let z, text, colorscale, zmin, zmax, label;
+  if(currentMetric==='winner_party'){
+    const partyToNum = {BJP:1, AITC:2, INC:3, CPM:4, ISF:5, AJUP:6, OTHER:7};
+    z = ACS.map(a => partyToNum[a.winner_party]||7);
+    colorscale = [[0,palette.bjp],[0.16,palette.bjp],[0.16,palette.aitc],[0.32,palette.aitc],
+                  [0.32,palette.inc],[0.48,palette.inc],[0.48,palette.cpm],[0.64,palette.cpm],
+                  [0.64,palette.isf],[0.80,palette.isf],[0.80,palette.ajup],[1,palette.ajup]];
+    zmin=1; zmax=7; label='Winner party';
+  } else {
+    z = ACS.map(a => a[currentMetric]==='' ? null : +a[currentMetric]);
+    if(currentMetric==='bjp_swing' || currentMetric==='tmc_swing' || currentMetric==='turnout_swing'){
+      const m = Math.max(...z.filter(v=>v!==null).map(Math.abs));
+      colorscale='RdBu'; zmin=-m; zmax=m;
+    } else if(currentMetric==='pct_deleted' || currentMetric==='muslim_pct'){
+      colorscale='YlOrRd'; zmin=0; zmax=Math.max(...z.filter(v=>v!==null));
+    } else {
+      colorscale='Viridis'; zmin=Math.min(...z.filter(v=>v!==null)); zmax=Math.max(...z.filter(v=>v!==null));
+    }
+    label = ({bjp_swing:'BJP swing (pp)', tmc_swing:'TMC swing (pp)', margin:'Winning margin (votes)',
+              pct_deleted:'SIR deletion %', turnout_swing:'Turnout swing (pp)', muslim_pct:'Muslim %'})[currentMetric];
+  }
+  const text2 = ACS.map(a => `<b>${a.ac_name}</b> (AC ${a.ac_no})<br>District: ${a.district}<br>Winner: ${a.winner_party} (${a.winner_name_2026})<br>Margin: ${fmt(a.margin,0)} votes<br>BJP swing: ${sgn(a.bjp_swing)} pp<br>TMC swing: ${sgn(a.tmc_swing)} pp`);
+  let visible = locations;
+  if(currentDistrict){
+    visible = ACS.filter(a=>a.district===currentDistrict).map(a=>a.ac_no);
+  }
+  const data = [{
+    type:'choropleth', geojson, locations, z, text:text2, hoverinfo:'text',
+    featureidkey:'properties.ac_no', colorscale, zmin, zmax,
+    colorbar:{title:label, thickness:14, len:0.8},
+    marker:{line:{color:'#FAF7F2', width:0.4}},
+  }];
+  const layout = {
+    geo:{fitbounds:'locations', visible:false, projection:{type:'mercator'}, bgcolor:'rgba(0,0,0,0)'},
+    margin:{t:20,b:20,l:0,r:0}, paper_bgcolor:'#fff', plot_bgcolor:'#fff',
+    font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A', size:13},
+  };
+  Plotly.react('mapPlot', data, layout, {displaylogo:false, responsive:true});
+  const m = ({
+    bjp_swing: `BJP gained ground in <b>${ACS.filter(a=>+a.bjp_swing>0).length}</b> of 293 ACs. Median swing <b>${sgn(median(ACS.map(a=>+a.bjp_swing)))} pp</b>. Heat concentrates in Jangalmahal, Bankura, and the SC reserved belt.`,
+    tmc_swing: `TMC lost share in <b>${ACS.filter(a=>+a.tmc_swing<0).length}</b> ACs. Held ground only in deep South 24 Parganas and parts of Murshidabad.`,
+    margin: `Median winning margin <b>${fmt(median(ACS.map(a=>+a.margin)),0)} votes</b>. ${ACS.filter(a=>+a.margin<5000).length} ACs decided by under 5,000 votes.`,
+    pct_deleted: `Estimated state-mean deletion rate <b>${fmt(mean(ACS.map(a=>+a.pct_deleted)),1)}%</b>, peaking in Murshidabad and Malda. Per-AC deletion lists themselves are captcha gated.`,
+    turnout_swing: `${ACS.filter(a=>+a.turnout_swing>0).length} ACs saw turnout climb. Mean rise <b>${sgn(mean(ACS.map(a=>+a.turnout_swing)))} pp</b>.`,
+    muslim_pct: `District demographics from the 2011 Census. Murshidabad sits at 67% Muslim, Malda 51%, Uttar Dinajpur 50%.`,
+    winner_party: `Final tally: BJP 207, AITC 80, INC 2, AJUP 2, CPM 1, ISF 1. The map mirrors a near total east west polarization.`,
+  })[currentMetric];
+  document.getElementById('mapTakeaway').innerHTML = m + ' <span style="color:var(--ink-soft)">Hover any constituency for the full record. Use the district filter to narrow the view.</span>';
+}
+
+// ---- Swing scatter ----
+let swingInited=false, swingThresh=15, swingColorBy='winner_party';
+function drawSwing(){
+  swingInited = true;
+  document.getElementById('swingThresh').addEventListener('input', e => {
+    swingThresh = +e.target.value;
+    document.getElementById('swingThreshLabel').textContent = swingThresh;
+    drawSwingChart();
+  });
+  document.querySelectorAll('#swingColor button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#swingColor button').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    swingColorBy = b.dataset.v;
+    drawSwingChart();
+  }));
+  drawSwingChart();
+}
+function drawSwingChart(){
+  const groups = {};
+  ACS.forEach(a => {
+    const k = a[swingColorBy] || 'Other';
+    if(!groups[k]) groups[k]=[];
+    groups[k].push(a);
+  });
+  const traces = Object.entries(groups).map(([name, arr]) => ({
+    x: arr.map(a=>+a.tmc_swing),
+    y: arr.map(a=>+a.bjp_swing),
+    text: arr.map(a=>`${a.ac_name} (AC ${a.ac_no})<br>${a.district}<br>BJP swing ${sgn(+a.bjp_swing)} | TMC swing ${sgn(+a.tmc_swing)}`),
+    hoverinfo:'text', mode:'markers', type:'scatter', name,
+    marker:{
+      size: arr.map(a => +a.bjp_swing > swingThresh ? 11 : 7),
+      color: swingColorBy==='winner_party' ? partyColor(name) : (swingColorBy==='cluster_name' ? archetypeColor(name) : null),
+      line:{color:'#fff', width:1},
+      opacity: 0.85,
+    }
+  }));
+  const layout = {
+    xaxis:{title:'TMC vote share swing (pp)', zeroline:true, zerolinecolor:'#bbb', gridcolor:'#EEE9DC'},
+    yaxis:{title:'BJP vote share swing (pp)', zeroline:true, zerolinecolor:'#bbb', gridcolor:'#EEE9DC'},
+    paper_bgcolor:'#fff', plot_bgcolor:'#fff',
+    margin:{t:20,b:60,l:60,r:20}, hovermode:'closest',
+    font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A', size:13},
+    shapes:[
+      {type:'line', x0:-50, x1:50, y0:swingThresh, y1:swingThresh,
+       line:{color:palette.bjp, width:1.2, dash:'dot'}}
+    ],
+  };
+  Plotly.react('swingPlot', traces, layout, {displaylogo:false, responsive:true});
+  const big = ACS.filter(a=>+a.bjp_swing > swingThresh).length;
+  document.getElementById('swingTakeaway').innerHTML = `<b>${big}</b> ACs cleared a +${swingThresh} pp BJP swing at the current threshold. The dashed line marks your cutoff. Most points sit above the y = -x line, meaning BJP gain came from a mix of direct TMC loss and previously fragmented anti-BJP votes consolidating away from TMC.`;
+}
+
+// ---- SIR ----
+let sirInited=false, sirRatio=1.0;
+function drawSir(){
+  sirInited = true;
+  document.getElementById('sirRatio').addEventListener('input', e => {
+    sirRatio = +e.target.value;
+    document.getElementById('sirRatioLabel').textContent = sirRatio.toFixed(1);
+    drawSirChart();
+  });
+  drawSirChart();
+}
+function drawSirChart(){
+  const bjp = ACS.filter(a => a.winner_party==='BJP');
+  const critical = bjp.filter(a => +a.ua_deleted > +a.margin * sirRatio);
+  const safe = bjp.filter(a => +a.ua_deleted <= +a.margin * sirRatio);
+  const m = Math.max(...bjp.map(a => Math.max(+a.margin, +a.ua_deleted)));
+  const traces = [
+    {x:safe.map(a=>+a.margin), y:safe.map(a=>+a.ua_deleted), text:safe.map(a=>`${a.ac_name}<br>margin ${fmt(a.margin,0)} | UA est ${fmt(a.ua_deleted,0)}`),
+     hoverinfo:'text', mode:'markers', type:'scatter', name:`UA ≤ ${sirRatio.toFixed(1)}x margin`,
+     marker:{size:8, color:palette.inc, opacity:.6, line:{color:'#fff',width:0.6}}},
+    {x:critical.map(a=>+a.margin), y:critical.map(a=>+a.ua_deleted), text:critical.map(a=>`${a.ac_name}<br>margin ${fmt(a.margin,0)} | UA est ${fmt(a.ua_deleted,0)}`),
+     hoverinfo:'text', mode:'markers', type:'scatter', name:`UA > ${sirRatio.toFixed(1)}x margin`,
+     marker:{size:11, color:palette.bjp, line:{color:'#fff',width:1}}},
+    {x:[0,m], y:[0, m*sirRatio], mode:'lines', name:'threshold',
+     line:{color:'#999', dash:'dot', width:1.2}, hoverinfo:'skip', showlegend:false}
+  ];
+  const layout = {
+    xaxis:{title:'BJP winning margin (votes)', gridcolor:'#EEE9DC'},
+    yaxis:{title:'Estimated UA-deleted voters', gridcolor:'#EEE9DC'},
+    paper_bgcolor:'#fff', plot_bgcolor:'#fff', margin:{t:20,b:60,l:70,r:20},
+    legend:{orientation:'h', y:-0.18}, font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A'},
+  };
+  Plotly.react('sirPlot', traces, layout, {displaylogo:false, responsive:true});
+  document.getElementById('sirTakeaway').innerHTML = `At the current threshold, <b>${critical.length}</b> of ${bjp.length} BJP wins are flagged. At a strict 1x cutoff this number is 27, close to The Wire's reported 25. Spearman rank correlation between deletion percentage and BJP swing across all 293 ACs is <b>+0.39 (p < 0.001)</b>, a moderate but statistically robust positive relationship. Concentration is in Murshidabad, Malda, and Uttar Dinajpur. The voter-level deletion lists are captcha-gated on the ECI portal, so per-AC UA totals here are estimated from the published state aggregate.`;
+}
+
+// ---- Predictors ----
+let predInited=false;
+function drawPredict(){
+  predInited = true;
+  const fi = FINDINGS.rf_feature_importance;
+  const items = Object.entries(fi).sort((a,b)=>a[1]-b[1]);
+  Plotly.react('rfPlot', [{
+    type:'bar', orientation:'h',
+    x: items.map(d=>d[1]),
+    y: items.map(d=>d[0]),
+    marker:{color:palette.bjp},
+    hovertemplate:'%{y}: %{x:.3f}<extra></extra>',
+  }], {
+    margin:{t:10,b:50,l:170,r:20}, paper_bgcolor:'#fff', plot_bgcolor:'#fff',
+    xaxis:{title:'Mean decrease in impurity', gridcolor:'#EEE9DC'},
+    yaxis:{automargin:true},
+    font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A'},
+  }, {displaylogo:false, responsive:true});
+  document.getElementById('rfTakeaway').innerHTML = `Random Forest classifier on twelve features per constituency. Five-fold CV accuracy <b>${(FINDINGS.rf_cv_accuracy_mean*100).toFixed(0)}%</b>. Top three predictors: <b>${FINDINGS.rf_top3_features.join(', ')}</b>. In plain English, where the parties stood in 2021 mattered more than demographics. SIR deletion estimates are mid-pack. Border-constituency status barely moves the needle.`;
+  drawOlsScatter();
+  drawPanel();
+}
+function drawOlsScatter(){
+  const x = ACS.map(a=>+a.turnout_swing), y = ACS.map(a=>+a.tmc_swing);
+  const xs = x.slice().sort((a,b)=>a-b);
+  const xrange=[xs[0], xs[xs.length-1]];
+  const beta = FINDINGS.ols_beta_turnout, intercept = FINDINGS.ols_intercept;
+  Plotly.react('olsPlot', [
+    {x, y, mode:'markers', type:'scatter', text:ACS.map(a=>a.ac_name), hoverinfo:'text',
+     marker:{size:6, color:palette.isf, opacity:.55, line:{color:'#fff',width:0.4}}, showlegend:false},
+    {x:xrange, y:xrange.map(v=>intercept + beta*v), mode:'lines',
+     line:{color:palette.bjp, width:2.4}, name:`y = ${fmt(intercept,2)} + ${fmt(beta,3)} x`},
+  ], {
+    margin:{t:10,b:50,l:60,r:20}, paper_bgcolor:'#fff', plot_bgcolor:'#fff',
+    xaxis:{title:'Turnout swing 2021 → 2026 (pp)', gridcolor:'#EEE9DC', zerolinecolor:'#bbb'},
+    yaxis:{title:'TMC vote share swing (pp)', gridcolor:'#EEE9DC', zerolinecolor:'#bbb'},
+    legend:{x:0.02, y:0.98, bgcolor:'rgba(255,255,255,.7)'},
+    font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A'},
+  }, {displaylogo:false, responsive:true});
+}
+function drawPanel(){
+  // Static numbers from findings or hard-coded state shares from the panel CSV.
+  const data = [
+    {x:[2006,2011,2016,2021,2026], y:[1.6,0.1,1.0,37.2,47.0], name:'BJP', mode:'lines+markers', line:{color:palette.bjp, width:3}, marker:{size:9}},
+    {x:[2006,2011,2016,2021,2026], y:[25.0,38.7,44.6,48.0,38.8], name:'AITC', mode:'lines+markers', line:{color:palette.aitc, width:3}, marker:{size:9}},
+    {x:[2006,2011,2016], y:[46.9,39.1,31.4], name:'Left + INC (top-2 only after 2016)', mode:'lines+markers',
+      line:{color:palette.cpm, width:2.4, dash:'dash'}, marker:{symbol:'square', size:9}},
+  ];
+  Plotly.react('panelPlot', data, {
+    margin:{t:10,b:40,l:50,r:20}, paper_bgcolor:'#fff', plot_bgcolor:'#fff',
+    xaxis:{tickvals:[2006,2011,2016,2021,2026], gridcolor:'#EEE9DC'},
+    yaxis:{title:'Statewide vote share (%)', gridcolor:'#EEE9DC'},
+    legend:{orientation:'h', y:-0.2},
+    font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A'},
+  }, {displaylogo:false, responsive:true});
+}
+
+// ---- Typology ----
+let typoInited=false, typoVisible=new Set();
+function drawTypo(){
+  typoInited = true;
+  const archetypes = [...new Set(ACS.map(a=>a.cluster_name).filter(Boolean))];
+  archetypes.forEach(a => typoVisible.add(a));
+  const grp = document.getElementById('clusterToggle');
+  grp.innerHTML = archetypes.map(a=>`<button class="active" data-v="${a}">${a}</button>`).join('');
+  grp.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    b.classList.toggle('active');
+    if(b.classList.contains('active')) typoVisible.add(b.dataset.v); else typoVisible.delete(b.dataset.v);
+    drawTypoChart();
+  }));
+  drawTypoChart();
+}
+function drawTypoChart(){
+  const groups = {};
+  ACS.forEach(a => {
+    if(!a.cluster_name || !typoVisible.has(a.cluster_name)) return;
+    if(!groups[a.cluster_name]) groups[a.cluster_name]=[];
+    groups[a.cluster_name].push(a);
+  });
+  const traces = Object.entries(groups).map(([name, arr]) => ({
+    x:arr.map(a=>+a.pca_x), y:arr.map(a=>+a.pca_y),
+    text:arr.map(a=>`${a.ac_name}<br>${a.district}<br>${a.cluster_name}<br>BJP swing ${sgn(+a.bjp_swing)} pp`),
+    hoverinfo:'text', mode:'markers', type:'scatter', name:`${name} (n=${arr.length})`,
+    marker:{size:9, color:archetypeColor(name), line:{color:'#fff',width:1}, opacity:.9}
+  }));
+  Plotly.react('typologyPlot', traces, {
+    margin:{t:10,b:50,l:60,r:20}, paper_bgcolor:'#fff', plot_bgcolor:'#fff',
+    xaxis:{title:'PC1', gridcolor:'#EEE9DC', zerolinecolor:'#bbb'},
+    yaxis:{title:'PC2', gridcolor:'#EEE9DC', zerolinecolor:'#bbb'},
+    legend:{orientation:'h', y:-0.18},
+    font:{family:'-apple-system,Helvetica,Arial', color:'#1B1B2A'},
+  }, {displaylogo:false, responsive:true});
+  const sizes = Object.entries(groups).map(([k,v])=>`${k}: ${v.length}`).join(', ');
+  document.getElementById('typologyTakeaway').innerHTML = `K-means clustering at k = 5 surfaces five distinct constituency types. Visible: ${sizes}. The Jangalmahal block sits clearly apart on PC1; Minority Fortress and SIR Battlegrounds overlap with the Mixed cloud, suggesting demographics alone don't separate every group. Toggle clusters to isolate one archetype.`;
+}
+
+// ---- Lookup table ----
+let dataInited=false;
+function initLookup(){
+  dataInited = true;
+  const tableEl = document.getElementById('lookupTable');
+  function render(){
+    const q = document.getElementById('searchBox').value.trim().toLowerCase();
+    const winner = document.getElementById('filterWinner').value;
+    const rows = ACS.filter(a => {
+      if(winner && a.winner_party !== winner) return false;
+      if(!q) return true;
+      return (a.ac_name||'').toLowerCase().includes(q) || String(a.ac_no).includes(q) || (a.district||'').toLowerCase().includes(q);
+    }).slice(0, 80);
+    tableEl.innerHTML = `<table style="width:100%;border-collapse:collapse;font-size:13px">
+      <thead><tr style="background:#F5F1E8">${['AC','Name','District','Winner','Margin','BJP swing','TMC swing','SIR %'].map(h=>`<th style="text-align:left;padding:8px;border-bottom:1px solid var(--line);font-weight:600">${h}</th>`).join('')}</tr></thead>
+      <tbody>${rows.map(a=>`<tr data-ac="${a.ac_no}" style="cursor:pointer;border-bottom:1px solid var(--line)">
+        <td style="padding:7px">${a.ac_no}</td><td style="padding:7px">${a.ac_name}</td><td style="padding:7px">${a.district}</td>
+        <td style="padding:7px;color:${partyColor(a.winner_party)};font-weight:600">${a.winner_party}</td>
+        <td style="padding:7px;text-align:right">${fmt(a.margin,0)}</td>
+        <td style="padding:7px;text-align:right">${sgn(a.bjp_swing)}</td>
+        <td style="padding:7px;text-align:right">${sgn(a.tmc_swing)}</td>
+        <td style="padding:7px;text-align:right">${fmt(a.pct_deleted,1)}</td>
+      </tr>`).join('')}</tbody></table>
+      <div class="smallnote">Showing ${rows.length} of ${ACS.length}. Click a row for the full record.</div>`;
+    tableEl.querySelectorAll('tr[data-ac]').forEach(tr => tr.addEventListener('click', () => {
+      const a = ACS.find(x=>String(x.ac_no)===tr.dataset.ac);
+      const fields = Object.entries(a).map(([k,v])=>`<tr><td style="padding:5px 12px 5px 0;color:var(--ink-soft)">${k}</td><td style="padding:5px 0">${v}</td></tr>`).join('');
+      document.getElementById('acDetail').innerHTML = `<div class="panel"><h2>AC ${a.ac_no}: ${a.ac_name}</h2><table style="font-size:13px">${fields}</table></div>`;
+    }));
+  }
+  document.getElementById('searchBox').addEventListener('input', render);
+  document.getElementById('filterWinner').addEventListener('change', render);
+  render();
+}
+
+function median(arr){ const a=arr.filter(v=>v!==null&&!Number.isNaN(v)).slice().sort((x,y)=>x-y); return a[Math.floor(a.length/2)]; }
+function mean(arr){ const a=arr.filter(v=>v!==null&&!Number.isNaN(v)); return a.reduce((s,v)=>s+v,0)/a.length; }
+
+buildKpis();
+initMap();
+</script>
+</body>
+</html>

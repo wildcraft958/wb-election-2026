@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              tmc_swing   R-squared:                       0.337
+Model:                            OLS   Adj. R-squared:                  0.335
+Method:                 Least Squares   F-statistic:                     148.0
+Date:                Wed, 06 May 2026   Prob (F-statistic):           8.21e-28
+Time:                        09:42:00   Log-Likelihood:                -1127.9
+No. Observations:                 293   AIC:                             2260.
+Df Residuals:                     291   BIC:                             2267.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+=================================================================================
+                    coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const           -14.6932      0.737    -19.950      0.000     -16.143     -13.244
+turnout_swing     0.5334      0.044     12.167      0.000       0.447       0.620
+==============================================================================
+Omnibus:                      130.459   Durbin-Watson:                   1.432
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             3347.192
+Skew:                           1.203   Prob(JB):                         0.00
+Kurtosis:                      19.382   Cond. No.                         18.6
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

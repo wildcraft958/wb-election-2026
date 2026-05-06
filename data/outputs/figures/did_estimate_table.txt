@@ -1,0 +1,11 @@
+DiD estimator (BJP vote share, pp)
+  Treated pre  (2021):  36.40
+  Treated post (2026):  50.86
+  Control pre  (2021):  32.12
+  Control post (2026):  37.35
+  DiD = (Tpost-Tpre) - (Cpost-Cpre) = +9.24 pp
+
+Welch t-test on bjp_swing: t = 5.058, p = < 0.001
+Parallel pre-trends (2006-2021): no (gap 5.02 pp/yr)
+
+Interpretation: report as causal ONLY if pre-trends are parallel; otherwise treat as descriptive.
