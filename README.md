@@ -6,6 +6,10 @@
 - Twelve-slide PDF carousel: [`data/outputs/linkedin_carousel/bengal_2026_analysis.pdf`](data/outputs/linkedin_carousel/bengal_2026_analysis.pdf)
 - Cleaned datasets: [`data/processed/`](data/processed/)
 
+> ## Disclaimer
+>
+> This is a **portfolio data-engineering and statistics exercise on publicly available election data**. It is not partisan commentary, journalism, or a definitive account of the 2026 West Bengal Assembly Election outcome. Every finding here is an illustration of methodology applied to public sources (Wikipedia AC tables, CEO West Bengal SIR PDF, Datameet shapefiles, 2011 Census, hand-curated defection news clippings) and is conditional on those sources plus the documented data caveats below. Headline state numbers (45.4%, 40.8%, 92.93%) are the published ECI values; per-AC numbers are computed from Wikipedia tables and may differ by 1 to 2 percentage points from official tallies. Anyone is welcome to replicate, dispute, or extend any specific number by running the script that produced it (`./run_all.sh`).
+
 ## Headline findings (real numbers from the published ECI tally)
 
 | Metric | Value |

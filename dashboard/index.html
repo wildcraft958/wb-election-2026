@@ -27,6 +27,9 @@ html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:15px/1.5
 header{padding:32px 40px 18px 40px;border-bottom:1px solid var(--line);background:var(--bg)}
 header h1{font-size:22px;font-weight:700;margin:0;letter-spacing:-.01em}
 header p{margin:6px 0 0 0;color:var(--ink-soft);font-size:13.5px;max-width:780px}
+header .disclaimer{margin:14px 0 0 0;padding:12px 14px;background:#F5F1E8;border-left:3px solid var(--accent);border-radius:0 6px 6px 0;color:var(--ink);font-size:12.5px;line-height:1.55;max-width:1080px}
+header .disclaimer b{font-weight:600}
+header .disclaimer a{color:var(--ink);text-decoration:underline}
 main{padding:24px 40px 60px 40px;max-width:1400px;margin:0 auto}
 .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:24px}
 .kpi{background:var(--panel);padding:14px 16px;border:1px solid var(--line);border-radius:8px}
@@ -64,7 +67,10 @@ footer{padding:24px 40px;color:var(--ink-soft);font-size:12px;border-top:1px sol
 <body>
 <header>
   <h1>West Bengal 2026 Assembly Election &nbsp;&middot;&nbsp; Data Analytics Dashboard</h1>
-  <p>Eleven analyses across 293 constituencies and five election cycles. Filter, slice, and drill in. Numbers reported as found.</p>
+  <p>By Animesh Raj. Eleven analyses across 293 constituencies and five election cycles. Filter, slice, drill in.</p>
+  <div class="disclaimer">
+    <b>Disclaimer.</b> This is a portfolio data-engineering and statistics exercise on public election data, not partisan commentary or a definitive account of the outcome. Findings are illustrations of methodology applied to public sources (Wikipedia AC tables, ECI, CEO West Bengal SIR PDF, Datameet, 2011 Census) and are conditional on those sources and the data caveats noted under each analysis. Headline state numbers (45.4%, 40.8%, 92.93%) are the published ECI values; per-AC numbers are computed from public Wikipedia tables and may differ by 1 to 2 percentage points from official tallies. Replicate, dispute, or extend any number by running the script that produced it: <a href="https://github.com/wildcraft958/wb-election-2026">github.com/wildcraft958/wb-election-2026</a>.
+  </div>
 </header>
 <main>
   <div class="kpis" id="kpiStrip"></div>
